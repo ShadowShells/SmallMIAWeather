@@ -10,8 +10,8 @@
   "nwsGrid": "MFL/105,51",
   "utcOffset": -5
  },
- "generated": "2026-11-28T16:13:02.798Z",
- "generatedTxt": "4:13 PM EST",
+ "generated": "2026-11-28T16:25:39.112Z",
+ "generatedTxt": "4:25 PM EST",
  "scores": {
   "ncep_hrrr_conus": {
    "bias": 2.8,
@@ -4595,6 +4595,12 @@
    "low": 61,
    "high_time": "343 PM",
    "precip": 0
+  },
+  "2026-11-28": {
+   "high": 73,
+   "low": 63,
+   "high_time": "148 PM",
+   "precip": 0
   }
  },
  "errors": [],
@@ -4651,7 +4657,7 @@
    "hour": 16,
    "trend": -1,
    "trendBucket": "≤0",
-   "rate": -0.1,
+   "rate": 0.1,
    "sky": "fair",
    "skyTxt": "FEW030 SCT180 OVC250",
    "gust": 0,
@@ -4718,7 +4724,7 @@
     "shift": 0.1
    },
    "stalled": true,
-   "stallMin": 142,
+   "stallMin": 152,
    "spikeGust": {
     "n": 403,
     "p": {
@@ -4753,7 +4759,7 @@
   },
   "wethr": {
    "date": "2026-11-28",
-   "fetched_utc": "2026-11-28T21:13:02.737Z",
+   "fetched_utc": "2026-11-28T21:25:39.003Z",
    "high": 73,
    "potential": 73,
    "time": "12:43 PM",
@@ -4762,7 +4768,8 @@
     "metar",
     "six_hour_high",
     "hf_metar",
-    "dsm"
+    "dsm",
+    "cli"
    ],
    "low": 63,
    "lowTime": "8:03 AM",
@@ -4786,14 +4793,16 @@
      "metar",
      "six_hour_high",
      "hf_metar",
-     "dsm"
+     "dsm",
+     "cli"
     ],
     "wethr_low_sources": [
      "omo",
      "hf_metar",
      "metar",
      "six_hour_low",
-     "dsm"
+     "dsm",
+     "cli"
     ],
     "wethr_high_source_detail": {
      "omo": {
@@ -4813,6 +4822,10 @@
       "count": 1
      },
      "dsm": {
+      "first_confirmed_utc": "2026-11-28 18:48:00",
+      "count": 1
+     },
+     "cli": {
       "first_confirmed_utc": "2026-11-28 18:48:00",
       "count": 1
      }
@@ -4835,6 +4848,10 @@
       "count": 2
      },
      "dsm": {
+      "first_confirmed_utc": "2026-11-28 13:03:00",
+      "count": 1
+     },
+     "cli": {
       "first_confirmed_utc": "2026-11-28 13:03:00",
       "count": 1
      }
@@ -7006,7 +7023,7 @@
     },
     {
      "t": "2026-11-28T18:48:00Z",
-     "c": 22.78,
+     "c": 22.8,
      "f": 73,
      "lo": 73,
      "hi": 73,
@@ -7399,6 +7416,30 @@
      "ws": 5,
      "wg": null,
      "metar": false
+    },
+    {
+     "t": "2026-11-28T21:15:00Z",
+     "c": 22,
+     "f": 71.6,
+     "lo": 71,
+     "hi": 72,
+     "dew": 13,
+     "wd": 10,
+     "ws": 3,
+     "wg": null,
+     "metar": false
+    },
+    {
+     "t": "2026-11-28T21:20:00Z",
+     "c": 22,
+     "f": 71.6,
+     "lo": 71,
+     "hi": 72,
+     "dew": 13,
+     "wd": 30,
+     "ws": 5,
+     "wg": null,
+     "metar": false
     }
    ]
   },
@@ -7540,8 +7581,8 @@
   "nws": {
    "high": 74,
    "text": "Mostly Cloudy",
-   "hourlyMax": 74,
-   "hourlyMaxTime": "3 PM",
+   "hourlyMax": 73,
+   "hourlyMaxTime": "4 PM",
    "popMid": 0
   },
   "dist": [
@@ -7852,10 +7893,10 @@
    "nowF": 71.6,
    "nowRange": "71–72",
    "nowSrc": "wethr 5-min",
-   "nowT": "2026-11-28T16:10:00.000Z",
-   "nowTime": "4:10 PM EST",
+   "nowT": "2026-11-28T16:20:00.000Z",
+   "nowTime": "4:20 PM EST",
    "dewF": 55,
-   "wind": "10 @ 5 kt",
+   "wind": "30 @ 5 kt",
    "wx": "",
    "sky": "",
    "raw": "",
@@ -8707,10 +8748,18 @@
     {
      "h": 16.166666666666668,
      "f": 71.6
+    },
+    {
+     "h": 16.25,
+     "f": 71.6
+    },
+    {
+     "h": 16.333333333333332,
+     "f": 71.6
     }
    ]
   },
-  "summary": "Call 73 (73° to 74°, 91%). Kalshi peak 73° to 74°, implied ~73.5. Bias-corrected blend 71.5 ± 0.5 °F. Observed high so far 73 °F (wethr, incl. 1-min). Nowcast 4 PM: -0.1 °F/h, last hour -1, fair; on 576 similar past days the CLI ended above 73 69% of the time (avg +0.76). Self-correction -0.3 °F from recent misses. Cheap: 75° to 76° (9% vs market 0%)."
+  "summary": "Call 73 (73° to 74°, 91%). Kalshi peak 73° to 74°, implied ~73.5. Bias-corrected blend 71.5 ± 0.5 °F. Observed high so far 73 °F (wethr, incl. 1-min). Nowcast 4 PM: +0.1 °F/h, last hour -1, fair; on 576 similar past days the CLI ended above 73 69% of the time (avg +0.76). Self-correction -0.3 °F from recent misses. Cheap: 75° to 76° (9% vs market 0%)."
  },
  "tomorrow": {
   "date": "2026-11-29",
