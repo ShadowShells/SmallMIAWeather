@@ -10,8 +10,8 @@
   "nwsGrid": "MFL/105,51",
   "utcOffset": -5
  },
- "generated": "2026-11-28T17:55:32.853Z",
- "generatedTxt": "5:55 PM EST",
+ "generated": "2026-11-28T18:12:39.562Z",
+ "generatedTxt": "6:12 PM EST",
  "scores": {
   "ncep_hrrr_conus": {
    "bias": 2.8,
@@ -4608,10 +4608,10 @@
   "date": "2026-11-28",
   "isToday": true,
   "call": "73° to 74°",
-  "callP": 0.8908681318681319,
+  "callP": 0.9509611333473702,
   "point": 73,
-  "mean": 69.8,
-  "meanRaw": 70.1,
+  "mean": 69.6,
+  "meanRaw": 69.9,
   "selfAdj": -0.3,
   "selfcal": {
    "n": 8,
@@ -4657,7 +4657,7 @@
    "hour": 16,
    "trend": -1,
    "trendBucket": "≤0",
-   "rate": -0.5,
+   "rate": -0.1,
    "sky": "fair",
    "skyTxt": "FEW035 OVC250",
    "gust": 0,
@@ -4667,11 +4667,10 @@
    "meanRise": 0.76,
    "base": 73,
    "emp": {
-    "73": 0.2817982017982018,
-    "74": 0.5197802197802197,
-    "75": 0.1734265734265734,
-    "76": 0.023376623376623374,
-    "77": 0.001618381618381618
+    "73": 0.39630292816515694,
+    "74": 0.5145354961028017,
+    "75": 0.08110385506635769,
+    "76": 0.008057720665683587
    },
    "peakBy": 16,
    "hoursLeft": 0,
@@ -4694,14 +4693,14 @@
     {
      "label": "75° to 76°",
      "lo": 75,
-     "hist": 0.1984215784215784,
+     "hist": 0.08916157573204127,
      "needRate": null,
      "status": "past late peak"
     },
     {
      "label": "77° to 78°",
      "lo": 77,
-     "hist": 0.001618381618381618,
+     "hist": 0,
      "needRate": null,
      "status": "past late peak"
     },
@@ -4714,17 +4713,17 @@
     }
    ],
    "upwind": {
-    "delta": 1.2,
+    "delta": -1,
     "used": [
      "FXE",
      "OPF",
      "HWO",
      "FLL"
     ],
-    "shift": 0.2
+    "shift": -0.1
    },
    "stalled": true,
-   "stallMin": 83,
+   "stallMin": 100,
    "spikeGust": {
     "n": 403,
     "p": {
@@ -4759,7 +4758,7 @@
   },
   "wethr": {
    "date": "2026-11-28",
-   "fetched_utc": "2026-11-28T22:55:32.739Z",
+   "fetched_utc": "2026-11-28T23:12:39.469Z",
    "high": 73,
    "potential": 73,
    "time": "12:43 PM",
@@ -7668,117 +7667,177 @@
      "ws": 5,
      "wg": null,
      "metar": false
+    },
+    {
+     "t": "2026-11-28T22:53:00Z",
+     "c": 20.6,
+     "f": 69.1,
+     "lo": 69,
+     "hi": 69,
+     "dew": 13.3,
+     "wd": 30,
+     "ws": 5,
+     "wg": null,
+     "metar": true
+    },
+    {
+     "t": "2026-11-28T22:55:00Z",
+     "c": 21,
+     "f": 69.8,
+     "lo": 69,
+     "hi": 70,
+     "dew": 13,
+     "wd": 30,
+     "ws": 4,
+     "wg": null,
+     "metar": false
+    },
+    {
+     "t": "2026-11-28T23:00:00Z",
+     "c": 21,
+     "f": 69.8,
+     "lo": 69,
+     "hi": 70,
+     "dew": 13,
+     "wd": 20,
+     "ws": 4,
+     "wg": null,
+     "metar": false
+    },
+    {
+     "t": "2026-11-28T23:05:00Z",
+     "c": 21,
+     "f": 69.8,
+     "lo": 69,
+     "hi": 70,
+     "dew": 13,
+     "wd": 40,
+     "ws": 3,
+     "wg": null,
+     "metar": false
+    },
+    {
+     "t": "2026-11-28T23:10:00Z",
+     "c": 21,
+     "f": 69.8,
+     "lo": 69,
+     "hi": 70,
+     "dew": 13,
+     "wd": 10,
+     "ws": 3,
+     "wg": null,
+     "metar": false
     }
    ]
   },
-  "blend": 69.6,
-  "expected": 73.5,
-  "sd": 0.56,
+  "blend": 69.4,
+  "expected": 73.4,
+  "sd": 0.64,
   "floor": 73,
   "models": [
    {
     "model": "UKMO",
     "raw": 71.7,
-    "peak": "5 PM",
+    "peak": "8 PM",
     "bias": 0.4,
     "mae": 1.2,
-    "n": 7,
-    "pace": -2.6,
-    "sectorErr": {
-     "n": 3,
-     "err": -1
-    },
-    "corr": 69.7,
-    "w": 0.245
-   },
-   {
-    "model": "NBM",
-    "raw": 71.3,
-    "peak": "5 PM",
-    "bias": 0,
-    "mae": 1.3,
     "n": 7,
     "pace": -2.2,
     "sectorErr": {
      "n": 3,
+     "err": -1
+    },
+    "corr": 70,
+    "w": 0.245
+   },
+   {
+    "model": "NBM",
+    "raw": 69.8,
+    "peak": "6 PM",
+    "bias": 0,
+    "mae": 1.3,
+    "n": 7,
+    "pace": -0.7,
+    "sectorErr": {
+     "n": 3,
      "err": -0.2
     },
-    "corr": 69.5,
+    "corr": 69.2,
     "w": 0.217
    },
    {
     "model": "ICON",
-    "raw": 70.6,
-    "peak": "5 PM",
+    "raw": 68.2,
+    "peak": "6 PM",
     "bias": 1,
     "mae": 1.4,
     "n": 7,
-    "pace": -1.5,
+    "pace": 0.9,
     "sectorErr": {
      "n": 3,
      "err": -1.6
     },
-    "corr": 69.6,
+    "corr": 69.1,
     "w": 0.193
    },
    {
     "model": "ECMWF",
-    "raw": 69.9,
-    "peak": "5 PM",
+    "raw": 68.4,
+    "peak": "6 PM",
     "bias": 1.2,
     "mae": 2,
     "n": 7,
-    "pace": -0.8,
+    "pace": 0.7,
     "sectorErr": {
      "n": 3,
      "err": -2.6
     },
-    "corr": 69.5,
+    "corr": 69.2,
     "w": 0.106
    },
    {
     "model": "HRRR",
-    "raw": 67.7,
-    "peak": "5 PM",
+    "raw": 66,
+    "peak": "6 PM",
     "bias": 2.5,
     "mae": 2.2,
     "n": 7,
-    "pace": 1.4,
+    "pace": 3.1,
     "sectorErr": {
      "n": 3,
      "err": -1.5
     },
-    "corr": 69.3,
+    "corr": 69,
     "w": 0.089
    },
    {
     "model": "GFS",
-    "raw": 73.9,
-    "peak": "5 PM",
+    "raw": 72.4,
+    "peak": "6 PM",
     "bias": -2.7,
     "mae": 2.4,
     "n": 7,
-    "pace": -4.8,
+    "pace": -3.3,
     "sectorErr": {
      "n": 3,
      "err": 3.3
     },
-    "corr": 69.5,
+    "corr": 69.2,
     "w": 0.076
    },
    {
     "model": "GEM",
-    "raw": 66.7,
-    "peak": "5 PM",
+    "raw": 64.3,
+    "peak": "6 PM",
     "bias": -0.4,
     "mae": 3.1,
     "n": 7,
-    "pace": 2.4,
+    "pace": 4.8,
     "sectorErr": {
      "n": 3,
      "err": 1.1
     },
-    "corr": 68.5,
+    "corr": 68.1,
     "w": 0.047
    },
    {
@@ -7815,19 +7874,19 @@
   "dist": [
    {
     "k": 73,
-    "p": 0.6049890109829921
+    "p": 0.667966610144649
    },
    {
     "k": 74,
-    "p": 0.2858791208851398
+    "p": 0.2829945232027213
    },
    {
     "k": 75,
-    "p": 0.09538461538461537
+    "p": 0.044607120286503724
    },
    {
     "k": 76,
-    "p": 0.012857142857142857
+    "p": 0.004431746366125974
    }
   ],
   "brackets": [
@@ -7864,8 +7923,8 @@
     "last": 0.99,
     "mid": 0.995,
     "p": 0.9754901960784318,
-    "model_p": 0.8908681318681319,
-    "edge": -0.08462206421029994
+    "model_p": 0.9509611333473702,
+    "edge": -0.02452906273106159
    },
    {
     "label": "75° to 76°",
@@ -7876,8 +7935,8 @@
     "last": 0.01,
     "mid": 0.005,
     "p": 0.004901960784313728,
-    "model_p": 0.10824175824175823,
-    "edge": 0.10333979745744451
+    "model_p": 0.0490388666526297,
+    "edge": 0.04413690586831597
    },
    {
     "label": "77° to 78°",
@@ -7888,8 +7947,8 @@
     "last": 0.01,
     "mid": 0.005,
     "p": 0.004901960784313728,
-    "model_p": 0.0008901098901098899,
-    "edge": -0.0040118508942038385
+    "model_p": 0,
+    "edge": -0.004901960784313728
    },
    {
     "label": "79° or above",
@@ -8000,29 +8059,29 @@
   },
   "ring": {
    "FXE": {
-    "T": 70,
-    "t": "2026-11-28T21:53:00Z",
+    "T": 67,
+    "t": "2026-11-28T22:53:00Z",
     "wd": 0
    },
    "OPF": {
-    "T": 69,
-    "t": "2026-11-28T21:53:00Z",
-    "wd": 360
+    "T": 68,
+    "t": "2026-11-28T22:53:00Z",
+    "wd": 10
    },
    "HST": {
-    "T": 71,
-    "t": "2026-11-28T21:55:00Z",
+    "T": 69.8,
+    "t": "2026-11-28T22:55:00Z",
     "wd": 350
    },
    "HWO": {
-    "T": 70,
-    "t": "2026-11-28T21:53:00Z",
-    "wd": 350
+    "T": 67,
+    "t": "2026-11-28T22:53:00Z",
+    "wd": 360
    },
    "FLL": {
-    "T": 70,
-    "t": "2026-11-28T21:53:00Z",
-    "wd": 350
+    "T": 68,
+    "t": "2026-11-28T22:53:00Z",
+    "wd": 10
    }
   },
   "regime": {
@@ -8111,16 +8170,16 @@
    "nowFit": 69.1,
    "maxSrc": "METAR",
    "maxTime": "12:53 PM",
-   "nowF": 69.1,
-   "nowRange": null,
-   "nowSrc": "METAR",
-   "nowT": "2026-11-28T17:53:00.000Z",
-   "nowTime": "5:53 PM EST",
-   "dewF": 56,
-   "wind": "30 @ 5 kt",
+   "nowF": 69.8,
+   "nowRange": "69–71",
+   "nowSrc": "wethr 5-min",
+   "nowT": "2026-11-28T18:10:00.000Z",
+   "nowTime": "6:10 PM EST",
+   "dewF": 55,
+   "wind": "10 @ 3 kt",
    "wx": "",
-   "sky": "FEW035 OVC250",
-   "raw": "METAR KMIA 282253Z 03005KT 10SM FEW035 OVC250 21/13 A3008 RMK AO2 SLP186 T02060133 $",
+   "sky": "",
+   "raw": "",
    "series": [
     {
      "h": 0,
@@ -9057,10 +9116,26 @@
     {
      "h": 17.883333333333333,
      "f": 69.1
+    },
+    {
+     "h": 17.916666666666668,
+     "f": 69.8
+    },
+    {
+     "h": 18,
+     "f": 69.8
+    },
+    {
+     "h": 18.083333333333332,
+     "f": 69.8
+    },
+    {
+     "h": 18.166666666666668,
+     "f": 69.8
     }
    ]
   },
-  "summary": "Call 73 (73° to 74°, 89%). Kalshi peak 73° to 74°, implied ~73.5. Bias-corrected blend 69.8 ± 0.56 °F. Observed high so far 73 °F (wethr, incl. 1-min). Nowcast 4 PM: -0.5 °F/h, last hour -1, fair; on 576 similar past days the CLI ended above 73 72% of the time (avg +0.76). Self-correction -0.3 °F from recent misses. Cheap: 75° to 76° (11% vs market 0%). Rich: 73° to 74° (89% vs market 98%)."
+  "summary": "Call 73 (73° to 74°, 95%). Kalshi peak 73° to 74°, implied ~73.5. Bias-corrected blend 69.6 ± 0.64 °F. Observed high so far 73 °F (wethr, incl. 1-min). Nowcast 4 PM: -0.1 °F/h, last hour -1, fair; on 576 similar past days the CLI ended above 73 60% of the time (avg +0.76). Self-correction -0.3 °F from recent misses."
  },
  "tomorrow": {
   "date": "2026-11-29",
@@ -9345,24 +9420,24 @@
     "lo": 79,
     "hi": 80,
     "bid": 0.41,
-    "ask": 0.45,
+    "ask": 0.43,
     "last": 0.46,
-    "mid": 0.43,
-    "p": 0.41951219512195126,
+    "mid": 0.42,
+    "p": 0.40975609756097564,
     "model_p": 0.3915810028387018,
-    "edge": -0.027931192283249473
+    "edge": -0.018175094722273855
    },
    {
     "label": "81° to 82°",
     "lo": 81,
     "hi": 82,
-    "bid": 0.5,
-    "ask": 0.53,
-    "last": 0.53,
-    "mid": 0.515,
-    "p": 0.5024390243902439,
+    "bid": 0.51,
+    "ask": 0.54,
+    "last": 0.5,
+    "mid": 0.525,
+    "p": 0.5121951219512195,
     "model_p": 0.3106660539934424,
-    "edge": -0.19177297039680152
+    "edge": -0.20152906795777714
    },
    {
     "label": "83° to 84°",
@@ -9397,7 +9472,7 @@
     "to": "81° to 82°",
     "cover": 0.9219512195121952
    },
-   "implied": 80.6
+   "implied": 80.7
   },
   "checkpoints": [
    {
@@ -9584,6 +9659,6 @@
    ]
   },
   "obs": null,
-  "summary": "Call 80 (79° to 80°, 39%). Kalshi peak 81° to 82°, implied ~80.6. Bias-corrected blend 80.1 ± 1.87 °F. Self-correction -0.7 °F from recent misses. Cheap: 77° to 78° (17% vs market 2%). Rich: 81° to 82° (31% vs market 50%)."
+  "summary": "Call 80 (79° to 80°, 39%). Kalshi peak 81° to 82°, implied ~80.7. Bias-corrected blend 80.1 ± 1.87 °F. Self-correction -0.7 °F from recent misses. Cheap: 77° to 78° (17% vs market 2%). Rich: 81° to 82° (31% vs market 51%)."
  }
 }
