@@ -1,11 +1,13 @@
 {
  "date": "2026-12-02",
- "fetched_utc": "2026-12-02T14:46:32.509Z",
+ "fetched_utc": "2026-12-02T14:57:26.080Z",
  "high": 80,
  "potential": 80,
  "time": "9:36 AM",
  "sources": [
-  "omo"
+  "omo",
+  "metar",
+  "hf_metar"
  ],
  "low": 76,
  "lowTime": "5:28 AM",
@@ -14,18 +16,20 @@
   "date": "2026-12-02",
   "wethr_high": 80,
   "wethr_low": 76,
-  "time_of_high_utc": "2026-12-02 14:37:00",
+  "time_of_high_utc": "2026-12-02 14:55:00",
   "time_of_low_utc": "2026-12-02 10:28:00",
   "potential_high": 80,
   "potential_low": 76,
-  "potential_high_time_utc": "2026-12-02 14:37:00",
+  "potential_high_time_utc": "2026-12-02 14:55:00",
   "potential_low_time_utc": "2026-12-02 10:28:00",
   "divergence": {
    "high": false,
    "low": false
   },
   "wethr_high_sources": [
-   "omo"
+   "omo",
+   "metar",
+   "hf_metar"
   ],
   "wethr_low_sources": [
    "omo",
@@ -35,7 +39,15 @@
   "wethr_high_source_detail": {
    "omo": {
     "first_confirmed_utc": "2026-12-02 14:36:00",
-    "count": 2
+    "count": 7
+   },
+   "metar": {
+    "first_confirmed_utc": "2026-12-02 14:53:00",
+    "count": 1
+   },
+   "hf_metar": {
+    "first_confirmed_utc": "2026-12-02 14:55:00",
+    "count": 1
    }
   },
   "wethr_low_source_detail": {
@@ -57,15 +69,51 @@
   "anomaly": false,
   "data_quality": {
    "nws": {
-    "ok": true,
-    "warnings": []
+    "ok": false,
+    "warnings": [
+     {
+      "code": "temperature_data_missing",
+      "severity": "critical",
+      "message": "5 minutes without a temperature reading in this window (all feeds combined); longest gap 2 min. A gap falls within ~60 min of the day's high, so wethr_high/wethr_low may be unreliable.",
+      "basis": "minutes",
+      "missing_count": 5,
+      "longest_run": 2,
+      "longest_run_minutes": 2,
+      "first_missing_utc": "2026-12-02 14:38:00",
+      "last_missing_utc": "2026-12-02 14:44:00",
+      "active": false,
+      "active_run": 0,
+      "near_extreme": true,
+      "near_high": true,
+      "near_low": false,
+      "missing_runs": [
+       {
+        "start_utc": "2026-12-02 14:38:00",
+        "end_utc": "2026-12-02 14:39:00",
+        "minutes": 2
+       },
+       {
+        "start_utc": "2026-12-02 14:41:00",
+        "end_utc": "2026-12-02 14:42:00",
+        "minutes": 2
+       },
+       {
+        "start_utc": "2026-12-02 14:44:00",
+        "end_utc": "2026-12-02 14:44:00",
+        "minutes": 1
+       }
+      ],
+      "missing_runs_truncated": false,
+      "as_of_utc": "2026-12-02 14:57:03"
+     }
+    ]
    }
   }
  },
  "extra": {
-  "time_of_high_utc": "2026-12-02 14:37:00",
+  "time_of_high_utc": "2026-12-02 14:55:00",
   "time_of_low_utc": "2026-12-02 10:28:00",
-  "potential_high_time_utc": "2026-12-02 14:37:00",
+  "potential_high_time_utc": "2026-12-02 14:55:00",
   "potential_low_time_utc": "2026-12-02 10:28:00"
  },
  "obs": [
@@ -1594,6 +1642,18 @@
    "metar": false
   },
   {
+   "t": "2026-12-02T14:40:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 23,
+   "wd": 40,
+   "ws": 3,
+   "wg": null,
+   "metar": false
+  },
+  {
    "t": "2026-12-02T14:43:00Z",
    "c": 26.1,
    "f": 79,
@@ -1604,6 +1664,54 @@
    "ws": 4,
    "wg": null,
    "metar": true
+  },
+  {
+   "t": "2026-12-02T14:45:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 23,
+   "wd": 30,
+   "ws": 4,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-02T14:50:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 23,
+   "wd": 30,
+   "ws": 4,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-02T14:53:00Z",
+   "c": 26.7,
+   "f": 80.1,
+   "lo": 80,
+   "hi": 80,
+   "dew": 23.3,
+   "wd": 30,
+   "ws": 3,
+   "wg": null,
+   "metar": true
+  },
+  {
+   "t": "2026-12-02T14:55:00Z",
+   "c": 27,
+   "f": 80.6,
+   "lo": 80,
+   "hi": 81,
+   "dew": 23,
+   "wd": 40,
+   "ws": 3,
+   "wg": null,
+   "metar": false
   }
  ]
 }
