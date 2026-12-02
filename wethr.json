@@ -1,10 +1,11 @@
 {
  "date": "2026-12-02",
- "fetched_utc": "2026-12-02T19:56:05.709Z",
+ "fetched_utc": "2026-12-02T20:21:44.475Z",
  "high": 85,
  "potential": 85,
- "time": "12:53 PM",
+ "time": "12:44 PM",
  "sources": [
+  "dsm",
   "six_hour_high"
  ],
  "low": 76,
@@ -14,25 +15,31 @@
   "date": "2026-12-02",
   "wethr_high": 85,
   "wethr_low": 76,
-  "time_of_high_utc": "2026-12-02 17:52:00",
+  "time_of_high_utc": "2026-12-02 17:44:00",
   "time_of_low_utc": "2026-12-02 10:28:00",
   "potential_high": 85,
   "potential_low": 76,
-  "potential_high_time_utc": "2026-12-02 17:52:00",
+  "potential_high_time_utc": "2026-12-02 17:44:00",
   "potential_low_time_utc": "2026-12-02 10:28:00",
   "divergence": {
    "high": false,
    "low": false
   },
   "wethr_high_sources": [
+   "dsm",
    "six_hour_high"
   ],
   "wethr_low_sources": [
    "omo",
    "hf_metar",
+   "dsm",
    "six_hour_low"
   ],
   "wethr_high_source_detail": {
+   "dsm": {
+    "first_confirmed_utc": "2026-12-02 17:44:00",
+    "count": 1
+   },
    "six_hour_high": {
     "first_confirmed_utc": "2026-12-02 17:53:00",
     "count": 1
@@ -46,6 +53,10 @@
    "hf_metar": {
     "first_confirmed_utc": "2026-12-02 10:20:00",
     "count": 2
+   },
+   "dsm": {
+    "first_confirmed_utc": "2026-12-02 10:28:00",
+    "count": 1
    },
    "six_hour_low": {
     "first_confirmed_utc": "2026-12-02 11:53:00",
@@ -92,16 +103,16 @@
        }
       ],
       "missing_runs_truncated": false,
-      "as_of_utc": "2026-12-02 19:55:02"
+      "as_of_utc": "2026-12-02 20:21:02"
      }
     ]
    }
   }
  },
  "extra": {
-  "time_of_high_utc": "2026-12-02 17:52:00",
+  "time_of_high_utc": "2026-12-02 17:44:00",
   "time_of_low_utc": "2026-12-02 10:28:00",
-  "potential_high_time_utc": "2026-12-02 17:52:00",
+  "potential_high_time_utc": "2026-12-02 17:44:00",
   "potential_low_time_utc": "2026-12-02 10:28:00"
  },
  "obs": [
@@ -2158,6 +2169,18 @@
    "metar": false
   },
   {
+   "t": "2026-12-02T17:44:00Z",
+   "c": 29.44,
+   "f": 85,
+   "lo": 85,
+   "hi": 85,
+   "dew": null,
+   "wd": null,
+   "ws": null,
+   "wg": null,
+   "metar": false
+  },
+  {
    "t": "2026-12-02T17:45:00Z",
    "c": 29,
    "f": 84.2,
@@ -2504,6 +2527,66 @@
    "ws": 11,
    "wg": null,
    "metar": true
+  },
+  {
+   "t": "2026-12-02T19:55:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 22,
+   "wd": 80,
+   "ws": 11,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-02T20:00:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 22,
+   "wd": 60,
+   "ws": 8,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-02T20:05:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 22,
+   "wd": 70,
+   "ws": 9,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-02T20:10:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 22,
+   "wd": 80,
+   "ws": 10,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-02T20:15:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 22,
+   "wd": 90,
+   "ws": 11,
+   "wg": null,
+   "metar": false
   }
  ]
 }
