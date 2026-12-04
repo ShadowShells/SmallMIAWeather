@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "fetched_utc": "2026-12-04T15:55:28.579Z",
+ "fetched_utc": "2026-12-04T16:17:23.622Z",
  "high": 84,
  "potential": 84,
  "time": "9:51 AM",
@@ -84,13 +84,13 @@
      {
       "code": "temperature_data_missing",
       "severity": "critical",
-      "message": "63 minutes without a temperature reading in this window (all feeds combined); longest gap 58 min. A gap falls within ~60 min of the day's high and a gap falls within ~60 min of the day's low, so wethr_high/wethr_low may be unreliable.",
+      "message": "64 minutes without a temperature reading in this window (all feeds combined); longest gap 58 min. A gap falls within ~60 min of the day's high and a gap falls within ~60 min of the day's low, so wethr_high/wethr_low may be unreliable.",
       "basis": "minutes",
-      "missing_count": 63,
+      "missing_count": 64,
       "longest_run": 58,
       "longest_run_minutes": 58,
       "first_missing_utc": "2026-12-04 12:50:00",
-      "last_missing_utc": "2026-12-04 14:54:00",
+      "last_missing_utc": "2026-12-04 15:54:00",
       "active": false,
       "active_run": 0,
       "near_extreme": true,
@@ -116,10 +116,15 @@
         "start_utc": "2026-12-04 14:54:00",
         "end_utc": "2026-12-04 14:54:00",
         "minutes": 1
+       },
+       {
+        "start_utc": "2026-12-04 15:54:00",
+        "end_utc": "2026-12-04 15:54:00",
+        "minutes": 1
        }
       ],
       "missing_runs_truncated": false,
-      "as_of_utc": "2026-12-04 15:54:02"
+      "as_of_utc": "2026-12-04 16:17:01"
      }
     ]
    }
@@ -1677,6 +1682,78 @@
    "dew": 24,
    "wd": 120,
    "ws": 11,
+   "wg": 21,
+   "metar": false
+  },
+  {
+   "t": "2026-12-04T15:53:00Z",
+   "c": 27.8,
+   "f": 82,
+   "lo": 82,
+   "hi": 82,
+   "dew": 23.9,
+   "wd": 130,
+   "ws": 15,
+   "wg": null,
+   "metar": true
+  },
+  {
+   "t": "2026-12-04T15:55:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 24,
+   "wd": 130,
+   "ws": 15,
+   "wg": 21,
+   "metar": false
+  },
+  {
+   "t": "2026-12-04T16:00:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 24,
+   "wd": 130,
+   "ws": 15,
+   "wg": 21,
+   "metar": false
+  },
+  {
+   "t": "2026-12-04T16:05:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 24,
+   "wd": 130,
+   "ws": 15,
+   "wg": 21,
+   "metar": false
+  },
+  {
+   "t": "2026-12-04T16:10:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 24,
+   "wd": 130,
+   "ws": 15,
+   "wg": 21,
+   "metar": false
+  },
+  {
+   "t": "2026-12-04T16:15:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 24,
+   "wd": 130,
+   "ws": 15,
    "wg": 21,
    "metar": false
   }
