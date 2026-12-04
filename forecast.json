@@ -10,8 +10,8 @@
   "nwsGrid": "MFL/105,51",
   "utcOffset": -5
  },
- "generated": "2026-12-04T08:15:53.876Z",
- "generatedTxt": "8:15 AM EST",
+ "generated": "2026-12-04T08:26:59.923Z",
+ "generatedTxt": "8:26 AM EST",
  "scores": {
   "ncep_hrrr_conus": {
    "bias": 3.2,
@@ -4746,7 +4746,7 @@
     "95": 0.05389221556886226
    },
    "peakBy": 14,
-   "hoursLeft": 5.8,
+   "hoursLeft": 5.6,
    "nowF": 80.1,
    "reach": [
     {
@@ -4774,14 +4774,14 @@
      "label": "88° to 89°",
      "lo": 88,
      "hist": 0.5119760479041915,
-     "needRate": 2.6,
+     "needRate": 2.7,
      "status": "on pace"
     },
     {
      "label": "90° or above",
      "lo": 90,
      "hist": 0.280439121756487,
-     "needRate": 3.3,
+     "needRate": 3.4,
      "status": "close"
     }
    ],
@@ -4825,7 +4825,7 @@
   },
   "wethr": {
    "date": "2026-12-04",
-   "fetched_utc": "2026-12-04T13:15:53.792Z",
+   "fetched_utc": "2026-12-04T13:26:59.839Z",
    "high": 80,
    "potential": 80,
    "time": "12:00 AM",
@@ -4921,15 +4921,15 @@
        {
         "code": "temperature_data_missing",
         "severity": "critical",
-        "message": "No temperature reading for the last 19 minutes (all feeds combined); 22 minutes missing in this window. The station appears to still be down and a gap falls within ~60 min of the day's high and a gap falls within ~60 min of the day's low, so wethr_high/wethr_low may be unreliable.",
+        "message": "No temperature reading for the last 30 minutes (all feeds combined); 33 minutes missing in this window. The station appears to still be down and a gap falls within ~60 min of the day's high and a gap falls within ~60 min of the day's low, so wethr_high/wethr_low may be unreliable.",
         "basis": "minutes",
-        "missing_count": 22,
-        "longest_run": 19,
-        "longest_run_minutes": 19,
+        "missing_count": 33,
+        "longest_run": 30,
+        "longest_run_minutes": 30,
         "first_missing_utc": "2026-12-04 12:50:00",
-        "last_missing_utc": "2026-12-04 13:12:00",
+        "last_missing_utc": "2026-12-04 13:23:00",
         "active": true,
-        "active_run": 19,
+        "active_run": 30,
         "near_extreme": true,
         "near_high": true,
         "near_low": true,
@@ -4941,12 +4941,12 @@
          },
          {
           "start_utc": "2026-12-04 12:54:00",
-          "end_utc": "2026-12-04 13:12:00",
-          "minutes": 19
+          "end_utc": "2026-12-04 13:23:00",
+          "minutes": 30
          }
         ],
         "missing_runs_truncated": false,
-        "as_of_utc": "2026-12-04 13:15:02"
+        "as_of_utc": "2026-12-04 13:26:02"
        }
       ]
      }
@@ -6386,9 +6386,9 @@
     "ask": 0.01,
     "last": 0.01,
     "mid": 0.005,
-    "p": 0.0049751243781094535,
+    "p": 0.004926108374384237,
     "model_p": 0.0015109409169683512,
-    "edge": -0.0034641834611411023
+    "edge": -0.003415167457415886
    },
    {
     "label": "82° to 83°",
@@ -6398,33 +6398,33 @@
     "ask": 0.02,
     "last": 0.01,
     "mid": 0.015,
-    "p": 0.01492537313432836,
+    "p": 0.01477832512315271,
     "model_p": 0.05483525483962588,
-    "edge": 0.03990988170529752
+    "edge": 0.04005692971647317
    },
    {
     "label": "84° to 85°",
     "lo": 84,
     "hi": 85,
-    "bid": 0.39,
-    "ask": 0.41,
-    "last": 0.42,
-    "mid": 0.4,
-    "p": 0.3980099502487563,
+    "bid": 0.4,
+    "ask": 0.43,
+    "last": 0.4,
+    "mid": 0.41500000000000004,
+    "p": 0.4088669950738917,
     "model_p": 0.361699158908102,
-    "edge": -0.03631079134065429
+    "edge": -0.04716783616578968
    },
    {
     "label": "86° to 87°",
     "lo": 86,
     "hi": 87,
-    "bid": 0.56,
+    "bid": 0.55,
     "ask": 0.57,
-    "last": 0.56,
-    "mid": 0.565,
-    "p": 0.5621890547263682,
+    "last": 0.55,
+    "mid": 0.56,
+    "p": 0.5517241379310346,
     "model_p": 0.4614391022892058,
-    "edge": -0.10074995243716234
+    "edge": -0.09028503564182877
    },
    {
     "label": "88° to 89°",
@@ -6434,9 +6434,9 @@
     "ask": 0.02,
     "last": 0.02,
     "mid": 0.015,
-    "p": 0.01492537313432836,
+    "p": 0.01477832512315271,
     "model_p": 0.11515595032002415,
-    "edge": 0.1002305771856958
+    "edge": 0.10037762519687145
    },
    {
     "label": "90° or above",
@@ -6446,9 +6446,9 @@
     "ask": 0.01,
     "last": 0.01,
     "mid": 0.005,
-    "p": 0.0049751243781094535,
+    "p": 0.004926108374384237,
     "model_p": 0.0053595927260737825,
-    "edge": 0.000384468347964329
+    "edge": 0.00043348435168954515
    }
   ],
   "kalshi": {
@@ -6457,9 +6457,9 @@
    "window": {
     "from": "84° to 85°",
     "to": "86° to 87°",
-    "cover": 0.9601990049751244
+    "cover": 0.9605911330049263
    },
-   "implied": 85.7
+   "implied": 85.6
   },
   "checkpoints": [
    {
@@ -6580,9 +6580,9 @@
     "wd": 90
    },
    "HWO": {
-    "T": 79,
-    "t": "2026-12-04T12:53:00Z",
-    "wd": 110
+    "T": 81,
+    "t": "2026-12-04T13:18:00Z",
+    "wd": 100
    },
    "FLL": {
     "T": 80,
@@ -6597,7 +6597,7 @@
    "rainIn": 0.01,
    "cape90": 2418,
    "lowCloud": 35,
-   "totalCloud": 49,
+   "totalCloud": 48,
    "t850F": 62.4,
    "dewMax": 75.6,
    "notes": [
@@ -7102,7 +7102,7 @@
     }
    ]
   },
-  "summary": "Call 86 (86° to 87°, 46%). Kalshi peak 86° to 87°, implied ~85.7. Bias-corrected blend 85.8 ± 1.45 °F. Observed high so far 80.1 °F (wethr, incl. 1-min). Nowcast 7 AM: +3 °F/h, last hour +1, fair; on 168 similar past days the CLI ended above 80 99% of the time (avg +8.12). Self-correction -0.1 °F from recent misses. Cheap: 88° to 89° (12% vs market 1%). Rich: 86° to 87° (46% vs market 56%)."
+  "summary": "Call 86 (86° to 87°, 46%). Kalshi peak 86° to 87°, implied ~85.6. Bias-corrected blend 85.8 ± 1.45 °F. Observed high so far 80.1 °F (wethr, incl. 1-min). Nowcast 7 AM: +3 °F/h, last hour +1, fair; on 168 similar past days the CLI ended above 80 99% of the time (avg +8.12). Self-correction -0.1 °F from recent misses. Cheap: 88° to 89° (12% vs market 1%). Rich: 86° to 87° (46% vs market 55%)."
  },
  "tomorrow": {
   "date": "2026-12-05",
