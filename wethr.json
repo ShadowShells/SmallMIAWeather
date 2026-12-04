@@ -1,39 +1,33 @@
 {
  "date": "2026-12-04",
- "fetched_utc": "2026-12-04T13:40:19.464Z",
- "high": 80,
- "potential": 80,
- "time": "12:00 AM",
+ "fetched_utc": "2026-12-04T13:55:32.442Z",
+ "high": 82,
+ "potential": 82,
+ "time": "8:52 AM",
  "sources": [
-  "hf_metar",
   "omo",
-  "dsm",
-  "six_hour_high",
-  "metar"
+  "metar8"
  ],
  "low": 79,
  "lowTime": "7:31 AM",
  "raw": {
   "station_code": "KMIA",
   "date": "2026-12-04",
-  "wethr_high": 80,
+  "wethr_high": 82,
   "wethr_low": 79,
-  "time_of_high_utc": "2026-12-04 12:53:00",
+  "time_of_high_utc": "2026-12-04 13:53:00",
   "time_of_low_utc": "2026-12-04 12:31:00",
-  "potential_high": 80,
+  "potential_high": 82,
   "potential_low": 79,
-  "potential_high_time_utc": "2026-12-04 12:53:00",
+  "potential_high_time_utc": "2026-12-04 13:53:00",
   "potential_low_time_utc": "2026-12-04 12:31:00",
   "divergence": {
    "high": false,
    "low": false
   },
   "wethr_high_sources": [
-   "hf_metar",
    "omo",
-   "dsm",
-   "six_hour_high",
-   "metar"
+   "metar8"
   ],
   "wethr_low_sources": [
    "omo",
@@ -43,24 +37,12 @@
    "six_hour_low"
   ],
   "wethr_high_source_detail": {
-   "hf_metar": {
-    "first_confirmed_utc": "2026-12-04 05:00:00",
-    "count": 17
-   },
    "omo": {
-    "first_confirmed_utc": "2026-12-04 05:00:00",
-    "count": 85
-   },
-   "dsm": {
-    "first_confirmed_utc": "2026-12-04 06:29:00",
+    "first_confirmed_utc": "2026-12-04 13:52:00",
     "count": 1
    },
-   "six_hour_high": {
-    "first_confirmed_utc": "2026-12-04 11:53:00",
-    "count": 1
-   },
-   "metar": {
-    "first_confirmed_utc": "2026-12-04 12:53:00",
+   "metar8": {
+    "first_confirmed_utc": "2026-12-04 13:53:00",
     "count": 1
    }
   },
@@ -96,15 +78,15 @@
      {
       "code": "temperature_data_missing",
       "severity": "critical",
-      "message": "No temperature reading for the last 43 minutes (all feeds combined); 46 minutes missing in this window. The station appears to still be down and a gap falls within ~60 min of the day's high and a gap falls within ~60 min of the day's low, so wethr_high/wethr_low may be unreliable.",
+      "message": "61 minutes without a temperature reading in this window (all feeds combined); longest gap 58 min. A gap falls within ~60 min of the day's high and a gap falls within ~60 min of the day's low, so wethr_high/wethr_low may be unreliable.",
       "basis": "minutes",
-      "missing_count": 46,
-      "longest_run": 43,
-      "longest_run_minutes": 43,
+      "missing_count": 61,
+      "longest_run": 58,
+      "longest_run_minutes": 58,
       "first_missing_utc": "2026-12-04 12:50:00",
-      "last_missing_utc": "2026-12-04 13:36:00",
-      "active": true,
-      "active_run": 43,
+      "last_missing_utc": "2026-12-04 13:51:00",
+      "active": false,
+      "active_run": 0,
       "near_extreme": true,
       "near_high": true,
       "near_low": true,
@@ -116,21 +98,21 @@
        },
        {
         "start_utc": "2026-12-04 12:54:00",
-        "end_utc": "2026-12-04 13:36:00",
-        "minutes": 43
+        "end_utc": "2026-12-04 13:51:00",
+        "minutes": 58
        }
       ],
       "missing_runs_truncated": false,
-      "as_of_utc": "2026-12-04 13:39:01"
+      "as_of_utc": "2026-12-04 13:55:02"
      }
     ]
    }
   }
  },
  "extra": {
-  "time_of_high_utc": "2026-12-04 12:53:00",
+  "time_of_high_utc": "2026-12-04 13:53:00",
   "time_of_low_utc": "2026-12-04 12:31:00",
-  "potential_high_time_utc": "2026-12-04 12:53:00",
+  "potential_high_time_utc": "2026-12-04 13:53:00",
   "potential_low_time_utc": "2026-12-04 12:31:00"
  },
  "obs": [
@@ -1367,6 +1349,18 @@
    "dew": 23.3,
    "wd": null,
    "ws": 6,
+   "wg": null,
+   "metar": true
+  },
+  {
+   "t": "2026-12-04T13:53:00Z",
+   "c": 27.8,
+   "f": 82,
+   "lo": 82,
+   "hi": 82,
+   "dew": 22.8,
+   "wd": 110,
+   "ws": 9,
    "wg": null,
    "metar": true
   }
