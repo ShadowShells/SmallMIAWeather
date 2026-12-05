@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "fetched_utc": "2026-12-05T16:15:22.791Z",
+ "fetched_utc": "2026-12-05T16:25:52.316Z",
  "high": 84,
  "potential": 84,
  "time": "10:11 AM",
@@ -15,11 +15,11 @@
   "date": "2026-12-05",
   "wethr_high": 84,
   "wethr_low": 78,
-  "time_of_high_utc": "2026-12-05 15:43:00",
+  "time_of_high_utc": "2026-12-05 16:23:00",
   "time_of_low_utc": "2026-12-05 11:53:00",
   "potential_high": 84,
   "potential_low": 78,
-  "potential_high_time_utc": "2026-12-05 15:43:00",
+  "potential_high_time_utc": "2026-12-05 16:23:00",
   "potential_low_time_utc": "2026-12-05 11:53:00",
   "divergence": {
    "high": false,
@@ -36,7 +36,7 @@
   "wethr_high_source_detail": {
    "omo": {
     "first_confirmed_utc": "2026-12-05 15:11:00",
-    "count": 23
+    "count": 26
    },
    "hf_metar": {
     "first_confirmed_utc": "2026-12-05 15:15:00",
@@ -62,8 +62,8 @@
     "warnings": [
      {
       "code": "temperature_data_missing",
-      "severity": "critical",
-      "message": "1 minute without a temperature reading in this window (all feeds combined). A gap falls within ~60 min of the day's high, so wethr_high/wethr_low may be unreliable.",
+      "severity": "warning",
+      "message": "1 minute without a temperature reading in this window (all feeds combined); wethr_high/wethr_low may be affected.",
       "basis": "minutes",
       "missing_count": 1,
       "longest_run": 1,
@@ -72,8 +72,8 @@
       "last_missing_utc": "2026-12-05 14:44:00",
       "active": false,
       "active_run": 0,
-      "near_extreme": true,
-      "near_high": true,
+      "near_extreme": false,
+      "near_high": false,
       "near_low": false,
       "missing_runs": [
        {
@@ -83,16 +83,16 @@
        }
       ],
       "missing_runs_truncated": false,
-      "as_of_utc": "2026-12-05 16:15:02"
+      "as_of_utc": "2026-12-05 16:25:02"
      }
     ]
    }
   }
  },
  "extra": {
-  "time_of_high_utc": "2026-12-05 15:43:00",
+  "time_of_high_utc": "2026-12-05 16:23:00",
   "time_of_low_utc": "2026-12-05 11:53:00",
-  "potential_high_time_utc": "2026-12-05 15:43:00",
+  "potential_high_time_utc": "2026-12-05 16:23:00",
   "potential_low_time_utc": "2026-12-05 11:53:00"
  },
  "obs": [
@@ -1869,6 +1869,30 @@
    "dew": 23,
    "wd": 110,
    "ws": 9,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-05T16:15:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 23,
+   "wd": 110,
+   "ws": 9,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-05T16:20:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 23,
+   "wd": 140,
+   "ws": 7,
    "wg": null,
    "metar": false
   }
