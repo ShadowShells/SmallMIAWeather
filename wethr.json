@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "fetched_utc": "2026-12-07T00:36:33.107Z",
+ "fetched_utc": "2026-12-07T00:54:33.814Z",
  "high": 84,
  "potential": 84,
  "time": "11:00 AM",
@@ -92,8 +92,34 @@
   "anomaly": false,
   "data_quality": {
    "nws": {
-    "ok": true,
-    "warnings": []
+    "ok": false,
+    "warnings": [
+     {
+      "code": "temperature_data_missing",
+      "severity": "warning",
+      "message": "1 minute without a temperature reading in this window (all feeds combined); wethr_high/wethr_low may be affected.",
+      "basis": "minutes",
+      "missing_count": 1,
+      "longest_run": 1,
+      "longest_run_minutes": 1,
+      "first_missing_utc": "2026-12-07 00:34:00",
+      "last_missing_utc": "2026-12-07 00:34:00",
+      "active": false,
+      "active_run": 0,
+      "near_extreme": false,
+      "near_high": false,
+      "near_low": false,
+      "missing_runs": [
+       {
+        "start_utc": "2026-12-07 00:34:00",
+        "end_utc": "2026-12-07 00:34:00",
+        "minutes": 1
+       }
+      ],
+      "missing_runs_truncated": false,
+      "as_of_utc": "2026-12-07 00:54:01"
+     }
+    ]
    }
   }
  },
@@ -3151,6 +3177,78 @@
    "ws": 5,
    "wg": null,
    "metar": false
+  },
+  {
+   "t": "2026-12-07T00:30:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 22,
+   "wd": 110,
+   "ws": 6,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-07T00:35:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 22,
+   "wd": 100,
+   "ws": 6,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-07T00:40:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 22,
+   "wd": 110,
+   "ws": 6,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-07T00:45:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 22,
+   "wd": 120,
+   "ws": 6,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-07T00:50:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 22,
+   "wd": 110,
+   "ws": 6,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-07T00:53:00Z",
+   "c": 26.1,
+   "f": 79,
+   "lo": 79,
+   "hi": 79,
+   "dew": 22.2,
+   "wd": 110,
+   "ws": 6,
+   "wg": null,
+   "metar": true
   }
  ]
 }
