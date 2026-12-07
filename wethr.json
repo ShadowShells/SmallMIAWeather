@@ -1,10 +1,11 @@
 {
  "date": "2026-12-07",
- "fetched_utc": "2026-12-07T13:17:16.279Z",
+ "fetched_utc": "2026-12-07T13:27:48.008Z",
  "high": 80,
  "potential": 80,
  "time": "8:15 AM",
  "sources": [
+  "hf_metar",
   "omo"
  ],
  "low": 74,
@@ -14,17 +15,18 @@
   "date": "2026-12-07",
   "wethr_high": 80,
   "wethr_low": 74,
-  "time_of_high_utc": "2026-12-07 13:15:00",
+  "time_of_high_utc": "2026-12-07 13:25:00",
   "time_of_low_utc": "2026-12-07 08:32:00",
   "potential_high": 80,
   "potential_low": 74,
-  "potential_high_time_utc": "2026-12-07 13:15:00",
+  "potential_high_time_utc": "2026-12-07 13:25:00",
   "potential_low_time_utc": "2026-12-07 08:32:00",
   "divergence": {
    "high": false,
    "low": false
   },
   "wethr_high_sources": [
+   "hf_metar",
    "omo"
   ],
   "wethr_low_sources": [
@@ -33,9 +35,13 @@
    "six_hour_low"
   ],
   "wethr_high_source_detail": {
+   "hf_metar": {
+    "first_confirmed_utc": "2026-12-07 13:15:00",
+    "count": 3
+   },
    "omo": {
     "first_confirmed_utc": "2026-12-07 13:15:00",
-    "count": 1
+    "count": 11
    }
   },
   "wethr_low_source_detail": {
@@ -63,9 +69,9 @@
   }
  },
  "extra": {
-  "time_of_high_utc": "2026-12-07 13:15:00",
+  "time_of_high_utc": "2026-12-07 13:25:00",
   "time_of_low_utc": "2026-12-07 08:32:00",
-  "potential_high_time_utc": "2026-12-07 13:15:00",
+  "potential_high_time_utc": "2026-12-07 13:25:00",
   "potential_low_time_utc": "2026-12-07 08:32:00"
  },
  "obs": [
@@ -1361,6 +1367,42 @@
    "hi": 79,
    "dew": 24,
    "wd": 180,
+   "ws": 3,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-07T13:15:00Z",
+   "c": 27,
+   "f": 80.6,
+   "lo": 80,
+   "hi": 81,
+   "dew": 23,
+   "wd": 170,
+   "ws": 3,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-07T13:20:00Z",
+   "c": 27,
+   "f": 80.6,
+   "lo": 80,
+   "hi": 81,
+   "dew": 24,
+   "wd": 160,
+   "ws": 3,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-07T13:25:00Z",
+   "c": 27,
+   "f": 80.6,
+   "lo": 80,
+   "hi": 81,
+   "dew": 23,
+   "wd": 150,
    "ws": 3,
    "wg": null,
    "metar": false
