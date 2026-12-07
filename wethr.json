@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "fetched_utc": "2026-12-07T04:18:14.747Z",
+ "fetched_utc": "2026-12-07T04:41:31.439Z",
  "high": 84,
  "potential": 84,
  "time": "11:00 AM",
@@ -97,13 +97,13 @@
      {
       "code": "temperature_data_missing",
       "severity": "warning",
-      "message": "1 minute without a temperature reading in this window (all feeds combined); wethr_high/wethr_low may be affected.",
+      "message": "8 minutes without a temperature reading in this window (all feeds combined); longest gap 7 min; wethr_high/wethr_low may be affected.",
       "basis": "minutes",
-      "missing_count": 1,
-      "longest_run": 1,
-      "longest_run_minutes": 1,
+      "missing_count": 8,
+      "longest_run": 7,
+      "longest_run_minutes": 7,
       "first_missing_utc": "2026-12-07 00:34:00",
-      "last_missing_utc": "2026-12-07 00:34:00",
+      "last_missing_utc": "2026-12-07 04:23:00",
       "active": false,
       "active_run": 0,
       "near_extreme": false,
@@ -114,10 +114,15 @@
         "start_utc": "2026-12-07 00:34:00",
         "end_utc": "2026-12-07 00:34:00",
         "minutes": 1
+       },
+       {
+        "start_utc": "2026-12-07 04:17:00",
+        "end_utc": "2026-12-07 04:23:00",
+        "minutes": 7
        }
       ],
       "missing_runs_truncated": false,
-      "as_of_utc": "2026-12-07 04:18:02"
+      "as_of_utc": "2026-12-07 04:41:01"
      }
     ]
    }
@@ -3775,6 +3780,42 @@
    "dew": 23,
    "wd": 110,
    "ws": 5,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-07T04:25:00Z",
+   "c": 25,
+   "f": 77,
+   "lo": 77,
+   "hi": 77,
+   "dew": 23,
+   "wd": 120,
+   "ws": 4,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-07T04:30:00Z",
+   "c": 25,
+   "f": 77,
+   "lo": 77,
+   "hi": 77,
+   "dew": 23,
+   "wd": 120,
+   "ws": 4,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-07T04:35:00Z",
+   "c": 25,
+   "f": 77,
+   "lo": 77,
+   "hi": 77,
+   "dew": 23,
+   "wd": 110,
+   "ws": 6,
    "wg": null,
    "metar": false
   }
