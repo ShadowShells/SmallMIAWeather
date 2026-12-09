@@ -10,8 +10,8 @@
   "nwsGrid": "MFL/105,51",
   "utcOffset": -5
  },
- "generated": "2026-12-09T15:30:08.564Z",
- "generatedTxt": "3:30 PM EST",
+ "generated": "2026-12-09T15:42:41.640Z",
+ "generatedTxt": "3:42 PM EST",
  "scores": {
   "ncep_hrrr_conus": {
    "bias": 2.4,
@@ -4668,7 +4668,7 @@
   "date": "2026-12-09",
   "isToday": true,
   "call": "85° to 86°",
-  "callP": 0.9728635119074373,
+  "callP": 0.9675940334154967,
   "point": 85,
   "mean": 83.4,
   "meanRaw": 83.2,
@@ -4741,7 +4741,7 @@
    "hour": 15,
    "trend": -1,
    "trendBucket": "≤0",
-   "rate": -1.6,
+   "rate": -0.9,
    "sky": "fair",
    "skyTxt": "FEW032",
    "gust": 19,
@@ -4751,10 +4751,10 @@
    "meanRise": 0.74,
    "base": 84,
    "emp": {
-    "85": 0.6426360759493671,
-    "86": 0.3080253164556962,
-    "87": 0.04557278481012658,
-    "88": 0.003765822784810127
+    "85": 0.5852879746835443,
+    "86": 0.3557974683544304,
+    "87": 0.05407278481012659,
+    "88": 0.004841772151898735
    },
    "peakBy": 14,
    "hoursLeft": 0,
@@ -4784,7 +4784,7 @@
     {
      "label": "87° to 88°",
      "lo": 87,
-     "hist": 0.04933860759493671,
+     "hist": 0.05891455696202533,
      "needRate": null,
      "status": "past late peak"
     },
@@ -4797,15 +4797,14 @@
     }
    ],
    "upwind": {
-    "delta": 1.4,
+    "delta": 1.8,
     "used": [
-     "TMB",
      "HST"
     ],
-    "shift": 0.2
+    "shift": 0.3
    },
-   "stalled": false,
-   "stallMin": 0,
+   "stalled": true,
+   "stallMin": 40,
    "spikeGust": {
     "n": 369,
     "p": {
@@ -4840,7 +4839,7 @@
   },
   "wethr": {
    "date": "2026-12-09",
-   "fetched_utc": "2026-12-09T20:30:08.469Z",
+   "fetched_utc": "2026-12-09T20:42:41.587Z",
    "high": 85,
    "potential": 85,
    "time": "12:53 PM",
@@ -7345,12 +7344,48 @@
      "ws": 7,
      "wg": null,
      "metar": false
+    },
+    {
+     "t": "2026-12-09T20:30:00Z",
+     "c": 28,
+     "f": 82.4,
+     "lo": 82,
+     "hi": 83,
+     "dew": 20,
+     "wd": 150,
+     "ws": 7,
+     "wg": null,
+     "metar": false
+    },
+    {
+     "t": "2026-12-09T20:35:00Z",
+     "c": 28,
+     "f": 82.4,
+     "lo": 82,
+     "hi": 83,
+     "dew": 20,
+     "wd": 130,
+     "ws": 9,
+     "wg": null,
+     "metar": false
+    },
+    {
+     "t": "2026-12-09T20:40:00Z",
+     "c": 28,
+     "f": 82.4,
+     "lo": 82,
+     "hi": 83,
+     "dew": 21,
+     "wd": 150,
+     "ws": 9,
+     "wg": null,
+     "metar": false
     }
    ]
   },
-  "blend": 82.8,
-  "expected": 85.2,
-  "sd": 0.64,
+  "blend": 82.9,
+  "expected": 85.3,
+  "sd": 0.7,
   "floor": 85,
   "models": [
    {
@@ -7472,14 +7507,14 @@
    },
    {
     "model": "GFS 925 mix",
-    "raw": 81.6,
-    "peak": "8 PM",
+    "raw": 83.4,
+    "peak": "9 PM",
     "bias": 1.2,
     "mae": 1,
     "n": 7,
     "pace": null,
     "sectorErr": null,
-    "corr": 82.8,
+    "corr": 84.6,
     "w": 0.049
    }
   ],
@@ -7493,15 +7528,15 @@
   "dist": [
    {
     "k": 85,
-    "p": 0.8032424885220611
+    "p": 0.7711547242355349
    },
    {
     "k": 86,
-    "p": 0.1696210233853761
+    "p": 0.19643930917996183
    },
    {
     "k": 87,
-    "p": 0.025065285530645486
+    "p": 0.0297429902310276
    }
   ],
   "brackets": [
@@ -7550,8 +7585,8 @@
     "last": 0.99,
     "mid": 0.995,
     "p": 0.9754901960784316,
-    "model_p": 0.9728635119074373,
-    "edge": -0.00262668417099432
+    "model_p": 0.9675940334154967,
+    "edge": -0.007896162662934914
    },
    {
     "label": "87° to 88°",
@@ -7562,8 +7597,8 @@
     "last": 0.01,
     "mid": 0.005,
     "p": 0.004901960784313726,
-    "model_p": 0.027136488092562392,
-    "edge": 0.022234527308248667
+    "model_p": 0.0324059665843723,
+    "edge": 0.027504005800058576
    },
    {
     "label": "89° or above",
@@ -7574,8 +7609,8 @@
     "last": 0.01,
     "mid": 0.005,
     "p": 0.004901960784313726,
-    "model_p": 3.4972025275692425e-16,
-    "edge": -0.004901960784313377
+    "model_p": 1.309952146755222e-13,
+    "edge": -0.004901960784182731
    }
   ],
   "kalshi": {
@@ -7672,16 +7707,16 @@
     "moist": "dry above"
    },
    "GFS": {
-    "t925": 66.6,
-    "t850": 61.8,
-    "lapse": 3.6,
-    "mix925": 81.2,
-    "mix850": 89.3,
-    "rh925": 83,
-    "rh850": 44,
+    "t925": 67.1,
+    "t850": 61.4,
+    "lapse": 4.3,
+    "mix925": 81.6,
+    "mix850": 89.1,
+    "rh925": 87,
+    "rh850": 73,
     "wind925": "SSE 7 kt",
     "cap": "partly mixed",
-    "moist": "dry above"
+    "moist": "moist cloud layer"
    }
   },
   "ring": {
@@ -7806,10 +7841,10 @@
    "nowF": 82.4,
    "nowRange": "82–83",
    "nowSrc": "wethr 5-min",
-   "nowT": "2026-12-09T15:25:00.000Z",
-   "nowTime": "3:25 PM EST",
-   "dewF": 68,
-   "wind": "160 @ 7 kt",
+   "nowT": "2026-12-09T15:40:00.000Z",
+   "nowTime": "3:40 PM EST",
+   "dewF": 70,
+   "wind": "150 @ 9 kt",
    "wx": "",
    "sky": "",
    "raw": "",
@@ -8625,10 +8660,22 @@
     {
      "h": 15.416666666666666,
      "f": 82.4
+    },
+    {
+     "h": 15.5,
+     "f": 82.4
+    },
+    {
+     "h": 15.583333333333334,
+     "f": 82.4
+    },
+    {
+     "h": 15.666666666666666,
+     "f": 82.4
     }
    ]
   },
-  "summary": "Call 85 (85° to 86°, 97%). Kalshi peak 85° to 86°, implied ~85.5. Bias-corrected blend 83.4 ± 0.64 °F. Observed high so far 85 °F (wethr, incl. 1-min). Nowcast 3 PM: -1.6 °F/h, last hour -1, fair, gusty; on 508 similar past days the CLI ended above 84 100% of the time (avg +0.74). Self-correction +0.2 °F from recent misses."
+  "summary": "Call 85 (85° to 86°, 97%). Kalshi peak 85° to 86°, implied ~85.5. Bias-corrected blend 83.4 ± 0.7 °F. Observed high so far 85 °F (wethr, incl. 1-min). Nowcast 3 PM: -0.9 °F/h, last hour -1, fair, gusty; on 508 similar past days the CLI ended above 84 100% of the time (avg +0.74). Self-correction +0.2 °F from recent misses."
  },
  "tomorrow": {
   "date": "2026-12-10",
@@ -8784,7 +8831,7 @@
    {
     "model": "GFS 925 mix",
     "raw": 85.7,
-    "peak": "3 PM",
+    "peak": "2 PM",
     "bias": 1.2,
     "mae": 1,
     "n": 7,
@@ -9081,14 +9128,14 @@
     "moist": "dry above"
    },
    "GFS": {
-    "t925": 69.6,
-    "t850": 59.7,
-    "lapse": 7.4,
+    "t925": 69.9,
+    "t850": 60.1,
+    "lapse": 7.3,
     "mix925": 85.7,
-    "mix850": 89.1,
-    "rh925": 74,
-    "rh850": 78,
-    "wind925": "WSW 14 kt",
+    "mix850": 89.5,
+    "rh925": 73,
+    "rh850": 73,
+    "wind925": "WSW 15 kt",
     "cap": "well mixed",
     "moist": "dry above"
    }
