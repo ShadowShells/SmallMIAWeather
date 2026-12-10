@@ -1,13 +1,14 @@
 {
  "date": "2026-12-10",
- "fetched_utc": "2026-12-10T21:29:08.579Z",
+ "fetched_utc": "2026-12-10T21:41:15.980Z",
  "high": 87,
  "potential": 87,
  "time": "1:45 PM",
  "sources": [
   "hf_metar",
   "omo",
-  "dsm"
+  "dsm",
+  "cli"
  ],
  "low": 73,
  "lowTime": "7:16 AM",
@@ -29,10 +30,12 @@
   "wethr_high_sources": [
    "hf_metar",
    "omo",
-   "dsm"
+   "dsm",
+   "cli"
   ],
   "wethr_low_sources": [
    "dsm",
+   "cli",
    "six_hour_low"
   ],
   "wethr_high_source_detail": {
@@ -47,10 +50,18 @@
    "dsm": {
     "first_confirmed_utc": "2026-12-10 18:46:00",
     "count": 1
+   },
+   "cli": {
+    "first_confirmed_utc": "2026-12-10 18:46:00",
+    "count": 1
    }
   },
   "wethr_low_source_detail": {
    "dsm": {
+    "first_confirmed_utc": "2026-12-10 12:16:00",
+    "count": 1
+   },
+   "cli": {
     "first_confirmed_utc": "2026-12-10 12:16:00",
     "count": 1
    },
@@ -2238,8 +2249,8 @@
   },
   {
    "t": "2026-12-10T18:46:00Z",
-   "c": 30.56,
-   "f": 87,
+   "c": 30.6,
+   "f": 87.1,
    "lo": 87,
    "hi": 87,
    "dew": null,
@@ -2666,6 +2677,30 @@
    "wd": 240,
    "ws": 11,
    "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-10T21:30:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 19,
+   "wd": 240,
+   "ws": 12,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-10T21:35:00Z",
+   "c": 28,
+   "f": 82.4,
+   "lo": 82,
+   "hi": 83,
+   "dew": 19,
+   "wd": 240,
+   "ws": 12,
+   "wg": 17,
    "metar": false
   }
  ]
