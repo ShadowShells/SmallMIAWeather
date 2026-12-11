@@ -10,8 +10,8 @@
   "nwsGrid": "MFL/105,51",
   "utcOffset": -5
  },
- "generated": "2026-12-11T16:27:32.401Z",
- "generatedTxt": "4:27 PM EST",
+ "generated": "2026-12-11T16:41:13.933Z",
+ "generatedTxt": "4:41 PM EST",
  "scores": {
   "ncep_hrrr_conus": {
    "bias": 1.8,
@@ -4673,6 +4673,12 @@
    "low": 71,
    "high_time": "146 PM",
    "precip": "T"
+  },
+  "2026-12-11": {
+   "high": 71,
+   "low": 63,
+   "high_time": "1217 AM",
+   "precip": 0
   }
  },
  "errors": [],
@@ -4753,7 +4759,7 @@
    "hour": 16,
    "trend": -1,
    "trendBucket": "≤0",
-   "rate": 0.2,
+   "rate": 0.3,
    "sky": "fair",
    "skyTxt": "CLR",
    "gust": 21,
@@ -4818,7 +4824,7 @@
     "shift": 0
    },
    "stalled": true,
-   "stallMin": 230,
+   "stallMin": 240,
    "spikeGust": {
     "n": 371,
     "p": {
@@ -4853,13 +4859,14 @@
   },
   "wethr": {
    "date": "2026-12-11",
-   "fetched_utc": "2026-12-11T21:27:32.301Z",
+   "fetched_utc": "2026-12-11T21:41:13.871Z",
    "high": 71,
    "potential": 71,
    "time": "12:00 AM",
    "sources": [
     "hf_metar",
     "omo",
+    "cli",
     "dsm"
    ],
    "low": 63,
@@ -4882,6 +4889,7 @@
     "wethr_high_sources": [
      "hf_metar",
      "omo",
+     "cli",
      "dsm"
     ],
     "wethr_low_sources": [
@@ -4889,6 +4897,7 @@
      "omo",
      "metar",
      "dsm",
+     "cli",
      "six_hour_low"
     ],
     "wethr_high_source_detail": {
@@ -4899,6 +4908,10 @@
      "omo": {
       "first_confirmed_utc": "2026-12-11 05:00:00",
       "count": 18
+     },
+     "cli": {
+      "first_confirmed_utc": "2026-12-11 05:17:00",
+      "count": 1
      },
      "dsm": {
       "first_confirmed_utc": "2026-12-11 05:17:00",
@@ -4919,6 +4932,10 @@
       "count": 1
      },
      "dsm": {
+      "first_confirmed_utc": "2026-12-11 12:58:00",
+      "count": 1
+     },
+     "cli": {
       "first_confirmed_utc": "2026-12-11 12:58:00",
       "count": 1
      },
@@ -4994,8 +5011,8 @@
     },
     {
      "t": "2026-12-11T05:17:00Z",
-     "c": 21.67,
-     "f": 71,
+     "c": 21.7,
+     "f": 71.1,
      "lo": 71,
      "hi": 71,
      "dew": null,
@@ -7523,6 +7540,30 @@
      "ws": 7,
      "wg": null,
      "metar": false
+    },
+    {
+     "t": "2026-12-11T21:30:00Z",
+     "c": 21,
+     "f": 69.8,
+     "lo": 69,
+     "hi": 70,
+     "dew": 2,
+     "wd": 20,
+     "ws": 5,
+     "wg": null,
+     "metar": false
+    },
+    {
+     "t": "2026-12-11T21:35:00Z",
+     "c": 21,
+     "f": 69.8,
+     "lo": 69,
+     "hi": 70,
+     "dew": 3,
+     "wd": null,
+     "ws": null,
+     "wg": null,
+     "metar": false
     }
    ]
   },
@@ -7989,10 +8030,10 @@
    "nowF": 69.8,
    "nowRange": "69–71",
    "nowSrc": "wethr 5-min",
-   "nowT": "2026-12-11T16:25:00.000Z",
-   "nowTime": "4:25 PM EST",
-   "dewF": 36,
-   "wind": "360 @ 7 kt",
+   "nowT": "2026-12-11T16:35:00.000Z",
+   "nowTime": "4:35 PM EST",
+   "dewF": 37,
+   "wind": "VRB kt",
    "wx": "",
    "sky": "",
    "raw": "",
@@ -8015,7 +8056,7 @@
     },
     {
      "h": 0.2833333333333333,
-     "f": 71
+     "f": 71.1
     },
     {
      "h": 0.3333333333333333,
@@ -8856,10 +8897,18 @@
     {
      "h": 16.416666666666668,
      "f": 69.8
+    },
+    {
+     "h": 16.5,
+     "f": 69.8
+    },
+    {
+     "h": 16.583333333333332,
+     "f": 69.8
     }
    ]
   },
-  "summary": "Call 71 (71° to 72°, 97%). Kalshi peak 71° to 72°, implied ~71.5. Bias-corrected blend 70.6 ± 1.14 °F. Observed high so far 71 °F (wethr, incl. 1-min). Nowcast 4 PM: +0.2 °F/h, last hour -1, fair, gusty; on 601 similar past days the CLI ended above 70 100% of the time (avg +0.75). Self-correction +0.3 °F from recent misses."
+  "summary": "Call 71 (71° to 72°, 97%). Kalshi peak 71° to 72°, implied ~71.5. Bias-corrected blend 70.6 ± 1.14 °F. Observed high so far 71 °F (wethr, incl. 1-min). Nowcast 4 PM: +0.3 °F/h, last hour -1, fair, gusty; on 601 similar past days the CLI ended above 70 100% of the time (avg +0.75). Self-correction +0.3 °F from recent misses."
  },
  "tomorrow": {
   "date": "2026-12-12",
