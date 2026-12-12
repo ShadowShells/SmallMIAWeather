@@ -4587,5 +4587,185 @@
    }
   },
   "final": true
+ },
+ "2026-12-12": {
+  "date": "2026-12-12",
+  "actual": 79,
+  "reviewed": "2026-12-12T22:16:07.414Z",
+  "peak": "12:53 PM",
+  "peakH": 12.9,
+  "maxHourly": 78,
+  "spike": 1,
+  "sector": "E/onshore",
+  "wind": "ESE 13.9 kt",
+  "cloudAM": 25,
+  "cloudPM": 60,
+  "dew8": 52,
+  "dew13": 60,
+  "dewChg": 8,
+  "rain": 0,
+  "gust": 24,
+  "tags": [
+   "onshore E flow",
+   "afternoon cloud cap",
+   "moistening",
+   "1-min spike +1",
+   "gusty"
+  ],
+  "summary": "High 79°F at 12:53 PM (1-minute data, 1° above the best hourly reading). onshore E flow (ESE 13.9 kt); afternoon cloud cap, moistening, gusty. Dewpoint 52→60°F by 1 PM. Closest: HRRR, NBM, GEM. Too cool: ICON, ECMWF, UKMO.",
+  "callHit": null,
+  "sources": [
+   {
+    "name": "Page · night before",
+    "val": 78.4,
+    "miss": -0.6,
+    "kind": "page"
+   },
+   {
+    "name": "Page · 10 AM nowcast",
+    "val": 78,
+    "miss": -1,
+    "kind": "page"
+   },
+   {
+    "name": "Page · 12 PM nowcast",
+    "val": 79.9,
+    "miss": 0.9,
+    "kind": "page"
+   },
+   {
+    "name": "Page · 2 PM nowcast",
+    "val": 79.5,
+    "miss": 0.5,
+    "kind": "page"
+   },
+   {
+    "name": "NWS",
+    "val": 78,
+    "miss": -1,
+    "kind": "other"
+   },
+   {
+    "name": "Similar days",
+    "val": 78.5,
+    "miss": -0.5,
+    "kind": "other"
+   },
+   {
+    "name": "HRRR · day before",
+    "val": 76.9,
+    "miss": -2.1,
+    "kind": "model"
+   },
+   {
+    "name": "HRRR · same day",
+    "val": 79,
+    "miss": 0,
+    "kind": "model"
+   },
+   {
+    "name": "GFS · day before",
+    "val": 77.3,
+    "miss": -1.7,
+    "kind": "model"
+   },
+   {
+    "name": "GFS · same day",
+    "val": 77.3,
+    "miss": -1.7,
+    "kind": "model"
+   },
+   {
+    "name": "NBM · day before",
+    "val": 77,
+    "miss": -2,
+    "kind": "model"
+   },
+   {
+    "name": "NBM · same day",
+    "val": 79,
+    "miss": 0,
+    "kind": "model"
+   },
+   {
+    "name": "ECMWF · day before",
+    "val": 76.9,
+    "miss": -2.1,
+    "kind": "model"
+   },
+   {
+    "name": "ECMWF · same day",
+    "val": 76.2,
+    "miss": -2.8,
+    "kind": "model"
+   },
+   {
+    "name": "ICON · day before",
+    "val": 76.1,
+    "miss": -2.9,
+    "kind": "model"
+   },
+   {
+    "name": "ICON · same day",
+    "val": 76.6,
+    "miss": -2.4,
+    "kind": "model"
+   },
+   {
+    "name": "GEM · day before",
+    "val": 78,
+    "miss": -1,
+    "kind": "model"
+   },
+   {
+    "name": "GEM · same day",
+    "val": 78.9,
+    "miss": -0.1,
+    "kind": "model"
+   },
+   {
+    "name": "UKMO · day before",
+    "val": 74.9,
+    "miss": -4.1,
+    "kind": "model"
+   },
+   {
+    "name": "UKMO · same day",
+    "val": 75,
+    "miss": -4,
+    "kind": "model"
+   }
+  ],
+  "models": {
+   "ncep_hrrr_conus": {
+    "day0": 79,
+    "day1": 76.9
+   },
+   "gfs_global": {
+    "day0": 77.3,
+    "day1": 77.3
+   },
+   "ncep_nbm_conus": {
+    "day0": 79,
+    "day1": 77
+   },
+   "ecmwf_ifs025": {
+    "day0": 76.2,
+    "day1": 76.9
+   },
+   "icon_seamless": {
+    "day0": 76.6,
+    "day1": 76.1
+   },
+   "gem_seamless": {
+    "day0": 78.9,
+    "day1": 78
+   },
+   "ukmo_seamless": {
+    "day0": 75,
+    "day1": 74.9
+   }
+  },
+  "final": false
  }
 }
