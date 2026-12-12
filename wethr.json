@@ -1,56 +1,57 @@
 {
  "date": "2026-12-12",
- "fetched_utc": "2026-12-12T05:42:09.117Z",
+ "fetched_utc": "2026-12-12T06:25:46.887Z",
  "high": 60,
  "potential": 60,
  "time": "12:00 AM",
  "sources": [
   "hf_metar",
-  "omo"
+  "omo",
+  "metar"
  ],
- "low": 61,
- "lowTime": "12:40 AM",
+ "low": 60,
+ "lowTime": "12:53 AM",
  "raw": {
   "station_code": "KMIA",
   "date": "2026-12-12",
   "wethr_high": 60,
-  "wethr_low": 61,
-  "time_of_high_utc": "2026-12-12 05:40:00",
-  "time_of_low_utc": "2026-12-12 05:40:00",
+  "wethr_low": 60,
+  "time_of_high_utc": "2026-12-12 06:23:00",
+  "time_of_low_utc": "2026-12-12 05:53:00",
   "potential_high": 60,
-  "potential_low": 61,
-  "potential_high_time_utc": "2026-12-12 05:40:00",
-  "potential_low_time_utc": "2026-12-12 05:40:00",
+  "potential_low": 60,
+  "potential_high_time_utc": "2026-12-12 06:23:00",
+  "potential_low_time_utc": "2026-12-12 05:53:00",
   "divergence": {
    "high": false,
    "low": false
   },
   "wethr_high_sources": [
    "hf_metar",
-   "omo"
+   "omo",
+   "metar"
   ],
   "wethr_low_sources": [
-   "hf_metar",
-   "omo"
+   "metar"
   ],
   "wethr_high_source_detail": {
    "hf_metar": {
     "first_confirmed_utc": "2026-12-12 05:00:00",
-    "count": 8
+    "count": 17
    },
    "omo": {
     "first_confirmed_utc": "2026-12-12 05:00:00",
-    "count": 41
+    "count": 84
+   },
+   "metar": {
+    "first_confirmed_utc": "2026-12-12 05:53:00",
+    "count": 1
    }
   },
   "wethr_low_source_detail": {
-   "hf_metar": {
-    "first_confirmed_utc": "2026-12-12 05:00:00",
-    "count": 8
-   },
-   "omo": {
-    "first_confirmed_utc": "2026-12-12 05:00:00",
-    "count": 41
+   "metar": {
+    "first_confirmed_utc": "2026-12-12 05:53:00",
+    "count": 1
    }
   },
   "calculation_logic": "nws",
@@ -64,10 +65,10 @@
   }
  },
  "extra": {
-  "time_of_high_utc": "2026-12-12 05:40:00",
-  "time_of_low_utc": "2026-12-12 05:40:00",
-  "potential_high_time_utc": "2026-12-12 05:40:00",
-  "potential_low_time_utc": "2026-12-12 05:40:00"
+  "time_of_high_utc": "2026-12-12 06:23:00",
+  "time_of_low_utc": "2026-12-12 05:53:00",
+  "potential_high_time_utc": "2026-12-12 06:23:00",
+  "potential_low_time_utc": "2026-12-12 05:53:00"
  },
  "obs": [
   {
@@ -163,6 +164,126 @@
    "dew": 6,
    "wd": 340,
    "ws": 4,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-12T05:40:00Z",
+   "c": 16,
+   "f": 60.8,
+   "lo": 60,
+   "hi": 61,
+   "dew": 6,
+   "wd": 340,
+   "ws": 3,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-12T05:45:00Z",
+   "c": 16,
+   "f": 60.8,
+   "lo": 60,
+   "hi": 61,
+   "dew": 6,
+   "wd": 330,
+   "ws": 4,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-12T05:50:00Z",
+   "c": 16,
+   "f": 60.8,
+   "lo": 60,
+   "hi": 61,
+   "dew": 6,
+   "wd": 320,
+   "ws": 3,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-12T05:53:00Z",
+   "c": 15.6,
+   "f": 60.1,
+   "lo": 60,
+   "hi": 60,
+   "dew": 6.1,
+   "wd": 340,
+   "ws": 4,
+   "wg": null,
+   "metar": true
+  },
+  {
+   "t": "2026-12-12T05:55:00Z",
+   "c": 16,
+   "f": 60.8,
+   "lo": 60,
+   "hi": 61,
+   "dew": 6,
+   "wd": 340,
+   "ws": 5,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-12T06:00:00Z",
+   "c": 16,
+   "f": 60.8,
+   "lo": 60,
+   "hi": 61,
+   "dew": 6,
+   "wd": 330,
+   "ws": 4,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-12T06:05:00Z",
+   "c": 16,
+   "f": 60.8,
+   "lo": 60,
+   "hi": 61,
+   "dew": 6,
+   "wd": 330,
+   "ws": 3,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-12T06:10:00Z",
+   "c": 16,
+   "f": 60.8,
+   "lo": 60,
+   "hi": 61,
+   "dew": 6,
+   "wd": 340,
+   "ws": 3,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-12T06:15:00Z",
+   "c": 16,
+   "f": 60.8,
+   "lo": 60,
+   "hi": 61,
+   "dew": 6,
+   "wd": 0,
+   "ws": 0,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-12T06:20:00Z",
+   "c": 16,
+   "f": 60.8,
+   "lo": 60,
+   "hi": 61,
+   "dew": 6,
+   "wd": 350,
+   "ws": 6,
    "wg": null,
    "metar": false
   }
