@@ -1,12 +1,13 @@
 {
  "date": "2026-12-13",
- "fetched_utc": "2026-12-13T19:55:45.777Z",
+ "fetched_utc": "2026-12-13T20:17:02.764Z",
  "high": 82,
  "potential": 82,
  "time": "12:44 PM",
  "sources": [
   "omo",
   "hf_metar",
+  "dsm",
   "six_hour_high"
  ],
  "low": 74,
@@ -29,6 +30,7 @@
   "wethr_high_sources": [
    "omo",
    "hf_metar",
+   "dsm",
    "six_hour_high"
   ],
   "wethr_low_sources": [
@@ -44,6 +46,10 @@
    },
    "hf_metar": {
     "first_confirmed_utc": "2026-12-13 17:45:00",
+    "count": 1
+   },
+   "dsm": {
+    "first_confirmed_utc": "2026-12-13 17:48:00",
     "count": 1
    },
    "six_hour_high": {
@@ -62,7 +68,7 @@
    },
    "dsm": {
     "first_confirmed_utc": "2026-12-13 06:59:00",
-    "count": 1
+    "count": 2
    },
    "six_hour_low": {
     "first_confirmed_utc": "2026-12-13 11:53:00",
@@ -99,7 +105,7 @@
        }
       ],
       "missing_runs_truncated": false,
-      "as_of_utc": "2026-12-13 19:55:02"
+      "as_of_utc": "2026-12-13 20:16:02"
      }
     ]
    }
@@ -2117,6 +2123,18 @@
    "metar": false
   },
   {
+   "t": "2026-12-13T17:48:00Z",
+   "c": 27.78,
+   "f": 82,
+   "lo": 82,
+   "hi": 82,
+   "dew": null,
+   "wd": null,
+   "ws": null,
+   "wg": null,
+   "metar": false
+  },
+  {
    "t": "2026-12-13T17:50:00Z",
    "c": 27,
    "f": 80.6,
@@ -2439,6 +2457,54 @@
    "ws": 17,
    "wg": 23,
    "metar": true
+  },
+  {
+   "t": "2026-12-13T19:55:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 22,
+   "wd": 100,
+   "ws": 16,
+   "wg": 22,
+   "metar": false
+  },
+  {
+   "t": "2026-12-13T20:00:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 22,
+   "wd": 100,
+   "ws": 14,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-13T20:05:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 22,
+   "wd": 100,
+   "ws": 16,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-13T20:10:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 22,
+   "wd": 100,
+   "ws": 14,
+   "wg": null,
+   "metar": false
   }
  ]
 }
