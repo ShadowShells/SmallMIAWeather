@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "fetched_utc": "2026-12-13T19:26:50.705Z",
+ "fetched_utc": "2026-12-13T19:40:40.876Z",
  "high": 82,
  "potential": 82,
  "time": "12:44 PM",
@@ -78,28 +78,28 @@
     "warnings": [
      {
       "code": "temperature_data_missing",
-      "severity": "critical",
-      "message": "No temperature reading for the last 2 minutes (all feeds combined). The station appears to still be down, so wethr_high/wethr_low may be unreliable.",
+      "severity": "warning",
+      "message": "8 minutes without a temperature reading in this window (all feeds combined); longest gap 8 min; wethr_high/wethr_low may be affected.",
       "basis": "minutes",
-      "missing_count": 2,
-      "longest_run": 2,
-      "longest_run_minutes": 2,
+      "missing_count": 8,
+      "longest_run": 8,
+      "longest_run_minutes": 8,
       "first_missing_utc": "2026-12-13 19:22:00",
-      "last_missing_utc": "2026-12-13 19:23:00",
-      "active": true,
-      "active_run": 2,
+      "last_missing_utc": "2026-12-13 19:29:00",
+      "active": false,
+      "active_run": 0,
       "near_extreme": false,
       "near_high": false,
       "near_low": false,
       "missing_runs": [
        {
         "start_utc": "2026-12-13 19:22:00",
-        "end_utc": "2026-12-13 19:23:00",
-        "minutes": 2
+        "end_utc": "2026-12-13 19:29:00",
+        "minutes": 8
        }
       ],
       "missing_runs_truncated": false,
-      "as_of_utc": "2026-12-13 19:26:01"
+      "as_of_utc": "2026-12-13 19:40:03"
      }
     ]
    }
@@ -2366,6 +2366,30 @@
    "wd": 10,
    "ws": 20,
    "wg": 27,
+   "metar": false
+  },
+  {
+   "t": "2026-12-13T19:30:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 21,
+   "wd": null,
+   "ws": null,
+   "wg": null,
+   "metar": false
+  },
+  {
+   "t": "2026-12-13T19:35:00Z",
+   "c": 26,
+   "f": 78.8,
+   "lo": 78,
+   "hi": 79,
+   "dew": 21,
+   "wd": 110,
+   "ws": 17,
+   "wg": null,
    "metar": false
   }
  ]
