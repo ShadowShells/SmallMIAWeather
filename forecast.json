@@ -10,8 +10,8 @@
   "nwsGrid": "MFL/105,51",
   "utcOffset": -5
  },
- "generated": "2026-12-22T15:55:29.604Z",
- "generatedTxt": "3:55 PM EST",
+ "generated": "2026-12-22T16:11:41.847Z",
+ "generatedTxt": "4:11 PM EST",
  "scores": {
   "ncep_hrrr_conus": {
    "bias": 1.9,
@@ -4746,10 +4746,10 @@
   "date": "2026-12-22",
   "isToday": true,
   "call": "80° to 81°",
-  "callP": 0.9406185409817629,
+  "callP": 0.9414893617004199,
   "point": 81,
-  "mean": 76.4,
-  "meanRaw": 76.4,
+  "mean": 75.9,
+  "meanRaw": 76,
   "selfAdj": 0,
   "selfcal": {
    "n": 14,
@@ -4816,22 +4816,21 @@
   },
   "callModel": null,
   "pacing": {
-   "hour": 14,
-   "trend": -2,
+   "hour": 15,
+   "trend": 0,
    "trendBucket": "≤0",
-   "rate": -2.2,
-   "sky": "cloudy/wet",
-   "skyTxt": "SCT030 BKN090 OVC110 · -RA",
+   "rate": 0,
+   "sky": "fair",
+   "skyTxt": "FEW027 BKN120 OVC250",
    "gust": 0,
    "gusty": false,
-   "key": "≤0|cloudy/wet",
-   "n": 165,
-   "meanRise": 0.74,
+   "key": "≤0|fair",
+   "n": 514,
+   "meanRise": 0.75,
    "base": 79,
    "emp": {
-    "81": 0.8762886597938143,
-    "83": 0.06185567010309277,
-    "84": 0.06185567010309277
+    "81": 0.8936170212765958,
+    "82": 0.10638297872340426
    },
    "peakBy": 15,
    "hoursLeft": 0,
@@ -4861,14 +4860,14 @@
     {
      "label": "82° to 83°",
      "lo": 82,
-     "hist": 0.12371134020618554,
+     "hist": 0.10638297872340426,
      "needRate": null,
      "status": "past late peak"
     },
     {
      "label": "84° or above",
      "lo": 84,
-     "hist": 0.06185567010309277,
+     "hist": 0,
      "needRate": null,
      "status": "past late peak"
     }
@@ -4893,7 +4892,7 @@
     "mean": 0.74,
     "ge1": 0.64
    },
-   "weight": 0.48,
+   "weight": 0.55,
    "sector": "E/onshore",
    "maxSoFar": 81
   },
@@ -4914,47 +4913,47 @@
   "wethr": null,
   "blend": 75.6,
   "expected": 81.1,
-  "sd": 0.95,
+  "sd": 0.81,
   "floor": 81,
   "models": [
    {
     "model": "NBM",
-    "raw": 76.1,
-    "peak": "3 PM",
+    "raw": 75.4,
+    "peak": "4 PM",
     "bias": 0.7,
     "mae": 1.5,
     "n": 7,
-    "pace": -1.5,
+    "pace": -0.2,
     "sectorErr": {
      "n": 20,
      "err": -1.2
     },
-    "corr": 75,
+    "corr": 75.4,
     "w": 0.206
    },
    {
     "model": "ICON",
-    "raw": 78.3,
-    "peak": "3 PM",
+    "raw": 77.9,
+    "peak": "4 PM",
     "bias": 1,
     "mae": 1.6,
     "n": 7,
-    "pace": -2.6,
+    "pace": -2.4,
     "sectorErr": {
      "n": 20,
      "err": -1.6
     },
-    "corr": 76.4,
+    "corr": 76.2,
     "w": 0.186
    },
    {
     "model": "ECMWF",
-    "raw": 76.4,
-    "peak": "3 PM",
+    "raw": 75,
+    "peak": "11 PM",
     "bias": 1.2,
     "mae": 1.7,
     "n": 7,
-    "pace": -2.3,
+    "pace": -0.5,
     "sectorErr": {
      "n": 20,
      "err": -2.8
@@ -4964,17 +4963,17 @@
    },
    {
     "model": "UKMO",
-    "raw": 79.3,
-    "peak": "3 PM",
+    "raw": 78.7,
+    "peak": "4 PM",
     "bias": 0.8,
     "mae": 1.8,
     "n": 7,
-    "pace": -3.5,
+    "pace": -3.4,
     "sectorErr": {
      "n": 20,
      "err": -2.1
     },
-    "corr": 76.7,
+    "corr": 76.1,
     "w": 0.152
    },
    {
@@ -4984,12 +4983,12 @@
     "bias": 0,
     "mae": 2,
     "n": 7,
-    "pace": -0.5,
+    "pace": 0.8,
     "sectorErr": {
      "n": 20,
      "err": -1.1
     },
-    "corr": 75,
+    "corr": 76,
     "w": 0.126
    },
    {
@@ -4999,27 +4998,27 @@
     "bias": 1.2,
     "mae": 2.6,
     "n": 7,
-    "pace": -2.5,
+    "pace": -1.3,
     "sectorErr": {
      "n": 20,
      "err": -1.5
     },
-    "corr": 76,
+    "corr": 77,
     "w": 0.078
    },
    {
     "model": "HRRR",
-    "raw": 77.7,
-    "peak": "3 PM",
+    "raw": 73.9,
+    "peak": "4 PM",
     "bias": 2.2,
     "mae": 3.1,
     "n": 7,
-    "pace": -3.8,
+    "pace": -1.8,
     "sectorErr": {
      "n": 20,
      "err": -2.5
     },
-    "corr": 75.1,
+    "corr": 72.9,
     "w": 0.056
    },
    {
@@ -5052,20 +5051,16 @@
    "text": "Chance Showers And Thunderstorms",
    "hourlyMax": 78,
    "hourlyMaxTime": "4 PM",
-   "popMid": 30
+   "popMid": 27
   },
   "dist": [
    {
     "k": 81,
-    "p": 0.9406185409817629
+    "p": 0.9414893617004199
    },
    {
-    "k": 83,
-    "p": 0.02969072167443428
-   },
-   {
-    "k": 84,
-    "p": 0.029690721649497865
+    "k": 82,
+    "p": 0.05851063829958003
    }
   ],
   "brackets": [
@@ -5114,8 +5109,8 @@
     "last": 0.99,
     "mid": 0.995,
     "p": 0.9754901960784316,
-    "model_p": 0.9406185409817629,
-    "edge": -0.034871655096668674
+    "model_p": 0.9414893617004199,
+    "edge": -0.03400083437801171
    },
    {
     "label": "82° to 83°",
@@ -5126,8 +5121,8 @@
     "last": 0.01,
     "mid": 0.005,
     "p": 0.004901960784313726,
-    "model_p": 0.029690737368739152,
-    "edge": 0.024788776584425427
+    "model_p": 0.058510638299580184,
+    "edge": 0.053608677515266455
    },
    {
     "label": "84° or above",
@@ -5138,8 +5133,8 @@
     "last": 0.01,
     "mid": 0.005,
     "p": 0.004901960784313726,
-    "model_p": 0.029690721649497865,
-    "edge": 0.02478876086518414
+    "model_p": 0,
+    "edge": -0.004901960784313726
    }
   ],
   "kalshi": {
@@ -5245,27 +5240,27 @@
   "ring": {
    "FXE": {
     "T": 76,
-    "t": "2026-12-22T19:53:00Z",
-    "wd": 120
-   },
-   "OPF": {
-    "T": 77,
-    "t": "2026-12-22T19:53:00Z",
+    "t": "2026-12-22T20:53:00Z",
     "wd": 130
    },
-   "HST": {
-    "T": 77,
-    "t": "2026-12-22T19:55:00Z",
-    "wd": 100
-   },
-   "HWO": {
+   "OPF": {
     "T": 75,
-    "t": "2026-12-22T20:41:00Z",
+    "t": "2026-12-22T20:53:00Z",
     "wd": 120
    },
+   "HST": {
+    "T": 76.3,
+    "t": "2026-12-22T20:55:00Z",
+    "wd": 0
+   },
+   "HWO": {
+    "T": 74,
+    "t": "2026-12-22T20:53:00Z",
+    "wd": 110
+   },
    "FLL": {
-    "T": 77,
-    "t": "2026-12-22T19:53:00Z",
+    "T": 75,
+    "t": "2026-12-22T20:53:00Z",
     "wd": 130
    }
   },
@@ -5359,13 +5354,13 @@
    "nowF": 75.9,
    "nowRange": null,
    "nowSrc": "METAR",
-   "nowT": "2026-12-22T14:53:00.000Z",
-   "nowTime": "2:53 PM EST",
+   "nowT": "2026-12-22T15:53:00.000Z",
+   "nowTime": "3:53 PM EST",
    "dewF": 69,
-   "wind": "130 @ 7 kt",
-   "wx": "-RA",
-   "sky": "SCT030 BKN090 OVC110",
-   "raw": "METAR KMIA 221953Z 13007KT 8SM -RA SCT030 BKN090 OVC110 24/21 A2998 RMK AO2 RAB21 SLP153 P0000 T02440206",
+   "wind": "110 @ 7 kt",
+   "wx": "",
+   "sky": "FEW027 BKN120 OVC250",
+   "raw": "METAR KMIA 222053Z 11007KT 10SM FEW027 BKN120 OVC250 24/21 A2997 RMK AO2 RAE31 SLP147 P0001 60001 T02440206 58013 $",
    "series": [
     {
      "h": 0.8833333333333333,
@@ -5426,10 +5421,14 @@
     {
      "h": 14.883333333333333,
      "f": 75.9
+    },
+    {
+     "h": 15.883333333333333,
+     "f": 75.9
     }
    ]
   },
-  "summary": "Call 81 (80° to 81°, 94%). Kalshi peak 80° to 81°, implied ~80.5. Bias-corrected blend 76.4 ± 0.95 °F. Observed high so far 81 °F. Nowcast 2 PM: -2.2 °F/h, last hour -2, cloudy/wet; on 165 similar past days the CLI ended above 79 100% of the time (avg +0.74)."
+  "summary": "Call 81 (80° to 81°, 94%). Kalshi peak 80° to 81°, implied ~80.5. Bias-corrected blend 75.9 ± 0.81 °F. Observed high so far 81 °F. Nowcast 3 PM: +0 °F/h, last hour +0, fair; on 514 similar past days the CLI ended above 79 100% of the time (avg +0.75)."
  },
  "tomorrow": {
   "date": "2026-12-23",
@@ -5717,9 +5716,9 @@
     "ask": 0.01,
     "last": 0.01,
     "mid": 0.005,
-    "p": 0.005235602094240838,
+    "p": 0.005208333333333334,
     "model_p": 0.03706426320969881,
-    "edge": 0.03182866111545797
+    "edge": 0.03185592987636547
    },
    {
     "label": "79° to 80°",
@@ -5729,21 +5728,21 @@
     "ask": 0.02,
     "last": 0.02,
     "mid": 0.015,
-    "p": 0.015706806282722512,
+    "p": 0.015625,
     "model_p": 0.1939912296537063,
-    "edge": 0.1782844233709838
+    "edge": 0.1783662296537063
    },
    {
     "label": "81° to 82°",
     "lo": 81,
     "hi": 82,
-    "bid": 0.19,
+    "bid": 0.2,
     "ask": 0.21,
     "last": 0.23,
-    "mid": 0.2,
-    "p": 0.20942408376963353,
+    "mid": 0.20500000000000002,
+    "p": 0.21354166666666669,
     "model_p": 0.39258964961367904,
-    "edge": 0.1831655658440455
+    "edge": 0.17904798294701235
    },
    {
     "label": "83° to 84°",
@@ -5751,11 +5750,11 @@
     "hi": 84,
     "bid": 0.7,
     "ask": 0.73,
-    "last": 0.69,
+    "last": 0.71,
     "mid": 0.715,
-    "p": 0.7486910994764397,
+    "p": 0.7447916666666666,
     "model_p": 0.29030873768867294,
-    "edge": -0.4583823617877668
+    "edge": -0.4544829289779937
    },
    {
     "label": "85° to 86°",
@@ -5763,11 +5762,11 @@
     "hi": 86,
     "bid": 0.01,
     "ask": 0.02,
-    "last": 0.03,
+    "last": 0.02,
     "mid": 0.015,
-    "p": 0.015706806282722512,
+    "p": 0.015625,
     "model_p": 0.07819914055626322,
-    "edge": 0.0624923342735407
+    "edge": 0.06257414055626322
    },
    {
     "label": "87° or above",
@@ -5777,9 +5776,9 @@
     "ask": 0.01,
     "last": 0.01,
     "mid": 0.005,
-    "p": 0.005235602094240838,
+    "p": 0.005208333333333334,
     "model_p": 0.007846979277979617,
-    "edge": 0.002611377183738779
+    "edge": 0.0026386459446462833
    }
   ],
   "kalshi": {
@@ -5788,7 +5787,7 @@
    "window": {
     "from": "81° to 82°",
     "to": "83° to 84°",
-    "cover": 0.9581151832460733
+    "cover": 0.9583333333333333
    },
    "implied": 83
   },
@@ -5890,7 +5889,7 @@
   },
   "ring": null,
   "regime": {
-   "windDir": 151,
+   "windDir": 150,
    "windTxt": "SSE",
    "windKt": 10.6,
    "rainIn": 0.08,
@@ -5913,18 +5912,18 @@
    "p90": 85.1,
    "top": [
     {
-     "date": "2012-12-10",
-     "high": 82,
-     "dir": "SSE",
-     "rain": 0,
-     "dew": 73.94
-    },
-    {
      "date": "2025-12-07",
      "high": 85,
      "dir": "SSE",
      "rain": 0,
      "dew": 74
+    },
+    {
+     "date": "2012-12-10",
+     "high": 82,
+     "dir": "SSE",
+     "rain": 0,
+     "dew": 73.94
     },
     {
      "date": "2014-12-24",
@@ -5941,6 +5940,13 @@
      "dew": 74
     },
     {
+     "date": "2018-12-14",
+     "high": 82,
+     "dir": "SE",
+     "rain": 0,
+     "dew": 73.9
+    },
+    {
      "date": "2013-12-29",
      "high": 80,
      "dir": "SSE",
@@ -5955,13 +5961,6 @@
      "dew": 73.04
     },
     {
-     "date": "2018-12-14",
-     "high": 82,
-     "dir": "SE",
-     "rain": 0,
-     "dew": 73.9
-    },
-    {
      "date": "2015-12-15",
      "high": 84,
      "dir": "SE",
@@ -5971,6 +5970,6 @@
    ]
   },
   "obs": null,
-  "summary": "Call 82 (81° to 82°, 39%). Kalshi peak 83° to 84°, implied ~83. Bias-corrected blend 81.9 ± 1.9 °F. Self-correction -0.1 °F from recent misses. Cheap: 81° to 82° (39% vs market 21%). Rich: 83° to 84° (29% vs market 75%)."
+  "summary": "Call 82 (81° to 82°, 39%). Kalshi peak 83° to 84°, implied ~83. Bias-corrected blend 81.9 ± 1.9 °F. Self-correction -0.1 °F from recent misses. Cheap: 81° to 82° (39% vs market 21%). Rich: 83° to 84° (29% vs market 74%)."
  }
 }
