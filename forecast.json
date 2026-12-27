@@ -10,8 +10,8 @@
   "nwsGrid": "MFL/105,51",
   "utcOffset": -5
  },
- "generated": "2026-12-27T09:12:30.857Z",
- "generatedTxt": "9:12 AM EST",
+ "generated": "2026-12-27T09:25:37.739Z",
+ "generatedTxt": "9:25 AM EST",
  "scores": {
   "ncep_hrrr_conus": {
    "bias": 2.6,
@@ -4883,7 +4883,7 @@
     "87": 0.0850850850850851
    },
    "peakBy": 16,
-   "hoursLeft": 6.8,
+   "hoursLeft": 6.6,
    "nowF": 71.1,
    "reach": [
     {
@@ -4904,34 +4904,25 @@
      "label": "80° to 81°",
      "lo": 80,
      "hist": 0.5355355355355356,
-     "needRate": 2.5,
+     "needRate": 2.6,
      "status": "on pace"
     },
     {
      "label": "82° to 83°",
      "lo": 82,
      "hist": 0.33433433433433435,
-     "needRate": 3.1,
+     "needRate": 3.2,
      "status": "on pace"
     },
     {
      "label": "84° or above",
      "lo": 84,
      "hist": 0.20820820820820823,
-     "needRate": 3.6,
+     "needRate": 3.8,
      "status": "on pace"
     }
    ],
-   "upwind": {
-    "delta": -0.1,
-    "used": [
-     "FXE",
-     "OPF",
-     "HWO",
-     "FLL"
-    ],
-    "shift": 0
-   },
+   "upwind": null,
    "stalled": false,
    "stallMin": 0,
    "spikeGust": {
@@ -5160,37 +5151,37 @@
     "label": "76° to 77°",
     "lo": 76,
     "hi": 77,
-    "bid": 0.09,
-    "ask": 0.1,
-    "last": 0.09,
-    "mid": 0.095,
-    "p": 0.0935960591133005,
+    "bid": 0.1,
+    "ask": 0.12,
+    "last": 0.12,
+    "mid": 0.11,
+    "p": 0.10837438423645321,
     "model_p": 0.0954036486331087,
-    "edge": 0.0018075895198081948
+    "edge": -0.01297073560334451
    },
    {
     "label": "78° to 79°",
     "lo": 78,
     "hi": 79,
     "bid": 0.45,
-    "ask": 0.46,
-    "last": 0.46,
-    "mid": 0.455,
-    "p": 0.4482758620689656,
+    "ask": 0.48,
+    "last": 0.48,
+    "mid": 0.46499999999999997,
+    "p": 0.458128078817734,
     "model_p": 0.42732625458347584,
-    "edge": -0.02094960748548974
+    "edge": -0.030801824234258146
    },
    {
     "label": "80° to 81°",
     "lo": 80,
     "hi": 81,
-    "bid": 0.41,
-    "ask": 0.45,
-    "last": 0.46,
-    "mid": 0.43,
-    "p": 0.4236453201970444,
+    "bid": 0.4,
+    "ask": 0.41,
+    "last": 0.41,
+    "mid": 0.405,
+    "p": 0.3990147783251232,
     "model_p": 0.39510348878296886,
-    "edge": -0.028541831414075514
+    "edge": -0.003911289542154361
    },
    {
     "label": "82° to 83°",
@@ -5198,7 +5189,7 @@
     "hi": 83,
     "bid": 0.02,
     "ask": 0.03,
-    "last": 0.02,
+    "last": 0.03,
     "mid": 0.025,
     "p": 0.024630541871921187,
     "model_p": 0.07516083115208884,
@@ -5223,9 +5214,9 @@
    "window": {
     "from": "78° to 79°",
     "to": "80° to 81°",
-    "cover": 0.87192118226601
+    "cover": 0.8571428571428572
    },
-   "implied": 79.3
+   "implied": 79.2
   },
   "checkpoints": [
    {
@@ -5329,33 +5320,7 @@
     "moist": "moist cloud layer"
    }
   },
-  "ring": {
-   "FXE": {
-    "T": 70,
-    "t": "2026-12-27T13:53:00Z",
-    "wd": 310
-   },
-   "OPF": {
-    "T": 70,
-    "t": "2026-12-27T13:53:00Z",
-    "wd": 320
-   },
-   "HST": {
-    "T": 70.5,
-    "t": "2026-12-27T13:55:00Z",
-    "wd": 320
-   },
-   "HWO": {
-    "T": 70,
-    "t": "2026-12-27T13:53:00Z",
-    "wd": 330
-   },
-   "FLL": {
-    "T": 71,
-    "t": "2026-12-27T13:53:00Z",
-    "wd": 320
-   }
-  },
+  "ring": {},
   "regime": {
    "windDir": 286,
    "windTxt": "WNW",
@@ -5491,7 +5456,7 @@
     }
    ]
   },
-  "summary": "Call 79 (78° to 79°, 43%). Kalshi peak 78° to 79°, implied ~79.3. Bias-corrected blend 79.4 ± 1.48 °F. Observed high so far 72 °F. Nowcast 8 AM: +4.1 °F/h, last hour +4, cloudy/wet; on 413 similar past days the CLI ended above 72 100% of the time (avg +8.45). Self-correction -0.2 °F from recent misses."
+  "summary": "Call 79 (78° to 79°, 43%). Kalshi peak 78° to 79°, implied ~79.2. Bias-corrected blend 79.4 ± 1.48 °F. Observed high so far 72 °F. Nowcast 8 AM: +4.1 °F/h, last hour +4, cloudy/wet; on 413 similar past days the CLI ended above 72 100% of the time (avg +8.45). Self-correction -0.2 °F from recent misses."
  },
  "tomorrow": {
   "date": "2026-12-28",
