@@ -10,8 +10,8 @@
   "nwsGrid": "MFL/105,51",
   "utcOffset": -5
  },
- "generated": "2026-12-30T19:30:34.747Z",
- "generatedTxt": "7:30 PM EST",
+ "generated": "2026-12-30T19:46:50.749Z",
+ "generatedTxt": "7:46 PM EST",
  "scores": {
   "ncep_hrrr_conus": {
    "bias": 0.7,
@@ -4928,7 +4928,16 @@
      "status": "past late peak"
     }
    ],
-   "upwind": null,
+   "upwind": {
+    "delta": -0.2,
+    "used": [
+     "FXE",
+     "OPF",
+     "HWO",
+     "FLL"
+    ],
+    "shift": 0
+   },
    "stalled": false,
    "stallMin": 0,
    "spikeGust": {
@@ -5293,7 +5302,38 @@
     "moist": "moist cloud layer"
    }
   },
-  "ring": {},
+  "ring": {
+   "FXE": {
+    "T": 61,
+    "t": "2026-12-31T00:00:00Z",
+    "wd": 30
+   },
+   "TMB": {
+    "T": 62,
+    "t": "2026-12-31T00:10:00Z",
+    "wd": 20
+   },
+   "OPF": {
+    "T": 63,
+    "t": "2026-12-31T00:38:00Z",
+    "wd": 20
+   },
+   "HST": {
+    "T": 62.8,
+    "t": "2026-12-30T23:55:00Z",
+    "wd": 360
+   },
+   "HWO": {
+    "T": 62,
+    "t": "2026-12-31T00:31:00Z",
+    "wd": 30
+   },
+   "FLL": {
+    "T": 63,
+    "t": "2026-12-31T00:19:00Z",
+    "wd": null
+   }
+  },
   "regime": {
    "windDir": 341,
    "windTxt": "NNW",
@@ -5849,7 +5889,7 @@
     "hi": 75,
     "bid": 0.46,
     "ask": 0.47,
-    "last": 0.48,
+    "last": 0.46,
     "mid": 0.46499999999999997,
     "p": 0.4626865671641791,
     "model_p": 0.07343652142274407,
